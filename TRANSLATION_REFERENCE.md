@@ -111,7 +111,7 @@ confidence: low
 
 ## Acquisition and licensing record
 
-The supplied scan and transcription are project inputs under the repository’s version control. The MED and online editorial resources are consulted by URL rather than redistributed. Britten and Holland’s 1886 dictionary is public domain and may be stored locally with provenance metadata. Cambridge manuscript images are not incorporated into this edition unless their attribution and non-commercial/no-derivatives conditions are preserved.
+The supplied scan and transcription are project inputs under the repository’s version control. The local-copy and attribution matrix is maintained in [`references/ATTRIBUTIONS.md`](references/ATTRIBUTIONS.md), with checksums in [`references/SHA256SUMS`](references/SHA256SUMS). The MED and other online editorial resources are cited by URL rather than redistributed because this repository has no verified license to mirror their page content. Britten and Holland’s 1886 dictionary is public domain and is stored locally with provenance metadata. Cambridge manuscript images are not incorporated into this edition unless their attribution and non-commercial/no-derivatives conditions are preserved.
 
 ## Validation requirements
 
