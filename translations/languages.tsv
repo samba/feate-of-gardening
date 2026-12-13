@@ -1,0 +1,77 @@
+name	region	kind	iso_639_1	iso_639_3	code_standard	translation_target
+English	North America and Europe	language	en	eng	ISO 639-1/3	true
+Spanish	North America and Europe	language	es	spa	ISO 639-1/3	true
+French	North America and Europe	language	fr	fra	ISO 639-1/3	true
+Haitian Creole	North America	language	ht	hat	ISO 639-1/3	true
+Dutch	North America and Europe	language	nl	nld	ISO 639-1/3	true
+Papiamento/Papiamentu	North America	language		pap	ISO 639-3	true
+Mandarin Chinese	North America and Europe	language	zh	cmn	ISO 639-1/3	true
+Cantonese	North America and Europe	language		yue	ISO 639-3	true
+Tagalog/Filipino	North America	language	tl	tgl	ISO 639-1/3	true
+Vietnamese	North America and Europe	language	vi	vie	ISO 639-1/3	true
+Arabic	North America and Europe	language	ar	ara	ISO 639-1/3	true
+Punjabi	North America and Europe	language	pa	pan	ISO 639-1/3	true
+Hindi	North America and Europe	language	hi	hin	ISO 639-1/3	true
+Urdu	North America and Europe	language	ur	urd	ISO 639-1/3	true
+Korean	North America and Europe	language	ko	kor	ISO 639-1/3	true
+German	North America and Europe	language	de	deu	ISO 639-1/3	true
+Italian	North America and Europe	language	it	ita	ISO 639-1/3	true
+Portuguese	North America and Europe	language	pt	por	ISO 639-1/3	true
+Mayan languages	North America	language family		myn	ISO 639-5	false
+K’iche’	North America	language		quc	ISO 639-3	true
+Q’eqchi’	North America	language		kek	ISO 639-3	true
+Yucatec Maya	North America	language		yua	ISO 639-3	true
+Nahuatl	North America	language		nah	ISO 639-3	true
+Mixtec languages	North America	language family		mix	ISO 639-5/3	false
+Zapotec languages	North America	language family		zap	ISO 639-5	false
+Cree	North America	language		cre	ISO 639-3	true
+Ojibwe/Anishinaabemowin	North America	language		oji	ISO 639-3	true
+Inuktitut	North America	language	iu	iku	ISO 639-1/3	true
+Greenlandic/Kalaallisut	North America	language	kl	kal	ISO 639-1/3	true
+Navajo/Diné bizaad	North America	language	nv	nav	ISO 639-1/3	true
+Cherokee	North America	language		chr	ISO 639-3	true
+Yupik languages	North America	language family		ypk	ISO 639-5	false
+Russian	Europe	language	ru	rus	ISO 639-1/3	true
+Polish	Europe	language	pl	pol	ISO 639-1/3	true
+Ukrainian	Europe	language	uk	ukr	ISO 639-1/3	true
+Romanian	Europe	language	ro	ron	ISO 639-1/3	true
+Turkish	Europe	language	tr	tur	ISO 639-1/3	true
+Greek	Europe	language	el	ell	ISO 639-1/3	true
+Czech	Europe	language	cs	ces	ISO 639-1/3	true
+Hungarian	Europe	language	hu	hun	ISO 639-1/3	true
+Swedish	Europe	language	sv	swe	ISO 639-1/3	true
+Serbian	Europe	language	sr	srp	ISO 639-1/3	true
+Croatian	Europe	language	hr	hrv	ISO 639-1/3	true
+Bosnian	Europe	language	bs	bos	ISO 639-1/3	true
+Montenegrin	Europe	language		cnr	ISO 639-3	true
+Bulgarian	Europe	language	bg	bul	ISO 639-1/3	true
+Danish	Europe	language	da	dan	ISO 639-1/3	true
+Norwegian	Europe	language	no	nor	ISO 639-1/3	true
+Finnish	Europe	language	fi	fin	ISO 639-1/3	true
+Slovak	Europe	language	sk	slk	ISO 639-1/3	true
+Albanian	Europe	language	sq	sqi	ISO 639-1/3	true
+Belarusian	Europe	language	be	bel	ISO 639-1/3	true
+Slovenian	Europe	language	sl	slv	ISO 639-1/3	true
+Catalan	Europe	language	ca	cat	ISO 639-1/3	true
+Basque	Europe	language	eu	eus	ISO 639-1/3	true
+Galician	Europe	language	gl	glg	ISO 639-1/3	true
+Welsh	Europe	language	cy	cym	ISO 639-1/3	true
+Irish	Europe	language	ga	gle	ISO 639-1/3	true
+Scottish Gaelic	Europe	language	gd	gla	ISO 639-1/3	true
+Breton	Europe	language	br	bre	ISO 639-1/3	true
+Occitan	Europe	language	oc	oci	ISO 639-1/3	true
+Corsican	Europe	language	co	cos	ISO 639-1/3	true
+Sardinian	Europe	language	sc	srd	ISO 639-1/3	true
+Frisian	Europe	language	fy	fry	ISO 639-1/3	true
+Romansh	Europe	language	rm	roh	ISO 639-1/3	true
+Faroese	Europe	language	fo	fao	ISO 639-1/3	true
+Icelandic	Europe	language	is	isl	ISO 639-1/3	true
+North Sámi	Europe	language		sme	ISO 639-3	true
+Romani	Europe	language		rom	ISO 639-3	true
+Yiddish	Europe	language	yi	yid	ISO 639-1/3	true
+Maltese	Europe	language	mt	mlt	ISO 639-1/3	true
+Luxembourgish	Europe	language	lb	ltz	ISO 639-1/3	true
+Ladin	Europe	language		lld	ISO 639-3	true
+Kashubian	Europe	language		csb	ISO 639-3	true
+Upper Sorbian	Europe	language		hsb	ISO 639-3	true
+Lower Sorbian	Europe	language		dsb	ISO 639-3	true
