@@ -105,6 +105,10 @@ confidence: low
 
 - [Britten and Holland, *A Dictionary of English Plant-Names*](https://www.biodiversitylibrary.org/item/220926), London, 1886. Public domain; use for variant plant names and historical identifications, not as a substitute for the medieval text.
 
+### Modern-reader terminology reference
+
+- [Royal Horticultural Society seed-sowing glossary](https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/seed-sowing-glossary) — confirms that a dibber/dibble is a pointed planting tool; used only to render `dybbyl` as “planting stick” in the interpretive layer while retaining the historical term in the notes.
+
 ## Acquisition and licensing record
 
 The supplied scan and transcription are project inputs under the repository’s version control. The MED and online editorial resources are consulted by URL rather than redistributed. Britten and Holland’s 1886 dictionary is public domain and may be stored locally with provenance metadata. Cambridge manuscript images are not incorporated into this edition unless their attribution and non-commercial/no-derivatives conditions are preserved.
