@@ -25,19 +25,20 @@ def section_rows(start, end):
     return [row for row in rows if start <= int(row['line']) <= end]
 
 
-md = [
-    '# The Feat of Gardening', '', '## Three-layer interlinear edition', '',
-    'The Markdown source retains the complete editorial record. The publication renderings use two derivative sections per poem section: original plus interpretive modern English, followed by original plus close transliteration.', '',
-    '| Line | Original digitized text | Expanded text | Literal modern-English gloss | Interpretive modern-English rendering | Notes | Confidence |',
-    '| ---: | --- | --- | --- | --- | --- | --- |',
-]
-for row in rows:
-    values = [row[key].replace('|', '\\|') for key in ('line', 'original_digitized_text', 'expanded_text', 'literal_gloss', 'interpretive_translation', 'notes', 'confidence')]
-    md.append('| ' + ' | '.join(values) + ' |')
-(ROOT / 'feate-of-gardening-interlinear.md').write_text('\n'.join(md) + '\n')
+def write_markdown():
+    md = [
+        '# The Feat of Gardening', '', '## Three-layer interlinear edition', '',
+        'This Markdown file is the complete editorial source reference. The publication outputs are emitted separately as close-translation and modern-interpretation artifact families.', '',
+        '| Line | Original digitized text | Expanded text | Literal modern-English gloss | Interpretive modern-English rendering | Notes | Confidence |',
+        '| ---: | --- | --- | --- | --- | --- | --- |',
+    ]
+    for row in rows:
+        values = [row[key].replace('|', '\\|') for key in ('line', 'original_digitized_text', 'expanded_text', 'literal_gloss', 'interpretive_translation', 'notes', 'confidence')]
+        md.append('| ' + ' | '.join(values) + ' |')
+    (ROOT / 'feate-of-gardening-interlinear.md').write_text('\n'.join(md) + '\n')
 
 
-css = '''
+CSS = '''
 @page { size: A4 portrait; margin: 14mm 13mm; }
 body { font-family: Georgia, serif; font-size: 10pt; line-height: 1.3; }
 h1 { font-size: 20pt; margin-bottom: 4pt; }
@@ -57,25 +58,28 @@ tr { page-break-inside: avoid; }
 .apparatus { page-break-before: always; }
 '''
 
-parts = [
-    '<!doctype html><html><head><meta charset="utf-8"><title>The Feat of Gardening</title><style>', css,
-    '</style></head><body><h1>The Feat of Gardening</h1>',
-    '<p class="intro">Publication layout: every table has at most three columns—line reference, unchanged original text, and one derivative layer. Each poem section appears twice: first with an interpretive modern-English rendering for easy reading, then with a close transliteration. Editorial expansions, notes, and confidence are collected in the apparatus.</p>',
-]
-for title, start, end in SECTIONS:
-    section = section_rows(start, end)
-    parts.append(f'<h2>{esc(title)} <span class="line-ref">({start}–{end})</span></h2>')
-    parts.append('<h3>Original and modern interpretation</h3><table><thead><tr><th class="line">Line</th><th class="original">Original</th><th class="derivative">Modern interpretation</th></tr></thead><tbody>')
-    for row in section:
-        parts.append(f'<tr><td class="line">{esc(row["line"])}</td><td class="original">{esc(row["original_digitized_text"])}</td><td class="derivative">{esc(row["interpretive_translation"])}</td></tr>')
-    parts.append('</tbody></table>')
-    parts.append('<h3>Original and close transliteration</h3><table><thead><tr><th class="line">Line</th><th class="original">Original</th><th class="derivative">Close transliteration</th></tr></thead><tbody>')
-    for row in section:
-        parts.append(f'<tr><td class="line">{esc(row["line"])}</td><td class="original">{esc(row["original_digitized_text"])}</td><td class="derivative">{esc(row["literal_gloss"])}</td></tr>')
-    parts.append('</tbody></table>')
-parts.append('<div class="apparatus"><h2>Editorial apparatus</h2><p>Expansions, lexical notes, botanical decisions, and confidence labels are keyed to the line reference.</p><table><thead><tr><th class="note-line">Line</th><th class="note">Expansion / note / confidence</th></tr></thead><tbody>')
-for row in rows:
-    apparatus = f"<b>Expanded:</b> {esc(row['expanded_text'])}<br><b>Note:</b> {esc(row['notes'])}<br><b>Confidence:</b> {esc(row['confidence'])}"
-    parts.append(f'<tr><td class="note-line">{esc(row["line"])}</td><td class="note">{apparatus}</td></tr>')
-parts.append('</tbody></table></div></body></html>')
-(ROOT / 'feate-of-gardening-interlinear.html').write_text(''.join(parts))
+
+def write_mode(mode, title, field, heading):
+    parts = [
+        '<!doctype html><html><head><meta charset="utf-8"><title>',
+        esc(title), '</title><style>', CSS, '</style></head><body>',
+        f'<h1>{esc(title)}</h1>',
+        f'<p class="intro">This is the {esc(mode)} publication of <i>The Feat of Gardening</i>. Every poem table contains only a line reference, the unchanged original text, and the {esc(heading.lower())}. The other translation mode is published separately. Editorial expansions, notes, and confidence are collected in the apparatus.</p>',
+    ]
+    for section_title, start, end in SECTIONS:
+        parts.append(f'<h2>{esc(section_title)} <span class="line-ref">({start}–{end})</span></h2>')
+        parts.append(f'<h3>Original and {esc(heading.lower())}</h3><table><thead><tr><th class="line">Line</th><th class="original">Original</th><th class="derivative">{esc(heading)}</th></tr></thead><tbody>')
+        for row in section_rows(start, end):
+            parts.append(f'<tr><td class="line">{esc(row["line"])}</td><td class="original">{esc(row["original_digitized_text"])}</td><td class="derivative">{esc(row[field])}</td></tr>')
+        parts.append('</tbody></table>')
+    parts.append('<div class="apparatus"><h2>Editorial apparatus</h2><p>Expansions, lexical notes, botanical decisions, and confidence labels are keyed to the line reference.</p><table><thead><tr><th class="note-line">Line</th><th class="note">Expansion / note / confidence</th></tr></thead><tbody>')
+    for row in rows:
+        apparatus = f"<b>Expanded:</b> {esc(row['expanded_text'])}<br><b>Note:</b> {esc(row['notes'])}<br><b>Confidence:</b> {esc(row['confidence'])}"
+        parts.append(f'<tr><td class="note-line">{esc(row["line"])}</td><td class="note">{apparatus}</td></tr>')
+    parts.append('</tbody></table></div></body></html>')
+    (ROOT / f'feate-of-gardening-{mode}.html').write_text(''.join(parts))
+
+
+write_markdown()
+write_mode('close', 'The Feat of Gardening — Close Translation', 'literal_gloss', 'Close translation')
+write_mode('modern', 'The Feat of Gardening — Modern Interpretation', 'interpretive_translation', 'Modern interpretation')

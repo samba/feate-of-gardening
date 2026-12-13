@@ -122,3 +122,4 @@ Before rendering EPUB or PDF:
 3. Reject empty fields, duplicated literal/interpretive fields, and source-column normalization.
 4. Require notes for every low-confidence lexical or botanical decision.
 5. Render and inspect representative pages from the beginning, middle, herb list, and saffron conclusion.
+6. Build and validate separate close-translation and modern-interpretation PDF/EPUB artifact families; never use a combined reader-facing derivative artifact.
