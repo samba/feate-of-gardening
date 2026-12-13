@@ -2,7 +2,7 @@
 
 ## Three-layer interlinear edition
 
-This edition preserves the committed diplomatic transcription in the first column. The second column is an editorial expansion of abbreviations where supplied; the third is a close modern-English gloss; the fourth is an interpretive rendering. Bracketed uncertainty and confidence labels are retained in the notes.
+The Markdown source retains the complete editorial record. The publication renderings use two derivative sections per poem section: original plus close transliteration, followed by original plus interpretive modern English.
 
 | Line | Original digitized text | Expanded text | Literal modern-English gloss | Interpretive modern-English rendering | Notes | Confidence |
 | ---: | --- | --- | --- | --- | --- | --- |
