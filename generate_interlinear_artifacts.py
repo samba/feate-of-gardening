@@ -27,7 +27,7 @@ def section_rows(start, end):
 
 md = [
     '# The Feat of Gardening', '', '## Three-layer interlinear edition', '',
-    'The Markdown source retains the complete editorial record. The publication renderings use two derivative sections per poem section: original plus close transliteration, followed by original plus interpretive modern English.', '',
+    'The Markdown source retains the complete editorial record. The publication renderings use two derivative sections per poem section: original plus interpretive modern English, followed by original plus close transliteration.', '',
     '| Line | Original digitized text | Expanded text | Literal modern-English gloss | Interpretive modern-English rendering | Notes | Confidence |',
     '| ---: | --- | --- | --- | --- | --- | --- |',
 ]
@@ -60,18 +60,18 @@ tr { page-break-inside: avoid; }
 parts = [
     '<!doctype html><html><head><meta charset="utf-8"><title>The Feat of Gardening</title><style>', css,
     '</style></head><body><h1>The Feat of Gardening</h1>',
-    '<p class="intro">Publication layout: every table has at most three columns—line reference, unchanged original text, and one derivative layer. Each poem section appears twice: first with a close transliteration, then with an interpretive modern-English rendering. Editorial expansions, notes, and confidence are collected in the apparatus.</p>',
+    '<p class="intro">Publication layout: every table has at most three columns—line reference, unchanged original text, and one derivative layer. Each poem section appears twice: first with an interpretive modern-English rendering for easy reading, then with a close transliteration. Editorial expansions, notes, and confidence are collected in the apparatus.</p>',
 ]
 for title, start, end in SECTIONS:
     section = section_rows(start, end)
     parts.append(f'<h2>{esc(title)} <span class="line-ref">({start}–{end})</span></h2>')
-    parts.append('<h3>Original and close transliteration</h3><table><thead><tr><th class="line">Line</th><th class="original">Original</th><th class="derivative">Close transliteration</th></tr></thead><tbody>')
-    for row in section:
-        parts.append(f'<tr><td class="line">{esc(row["line"])}</td><td class="original">{esc(row["original_digitized_text"])}</td><td class="derivative">{esc(row["literal_gloss"])}</td></tr>')
-    parts.append('</tbody></table>')
     parts.append('<h3>Original and modern interpretation</h3><table><thead><tr><th class="line">Line</th><th class="original">Original</th><th class="derivative">Modern interpretation</th></tr></thead><tbody>')
     for row in section:
         parts.append(f'<tr><td class="line">{esc(row["line"])}</td><td class="original">{esc(row["original_digitized_text"])}</td><td class="derivative">{esc(row["interpretive_translation"])}</td></tr>')
+    parts.append('</tbody></table>')
+    parts.append('<h3>Original and close transliteration</h3><table><thead><tr><th class="line">Line</th><th class="original">Original</th><th class="derivative">Close transliteration</th></tr></thead><tbody>')
+    for row in section:
+        parts.append(f'<tr><td class="line">{esc(row["line"])}</td><td class="original">{esc(row["original_digitized_text"])}</td><td class="derivative">{esc(row["literal_gloss"])}</td></tr>')
     parts.append('</tbody></table>')
 parts.append('<div class="apparatus"><h2>Editorial apparatus</h2><p>Expansions, lexical notes, botanical decisions, and confidence labels are keyed to the line reference.</p><table><thead><tr><th class="note-line">Line</th><th class="note">Expansion / note / confidence</th></tr></thead><tbody>')
 for row in rows:

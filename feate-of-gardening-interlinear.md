@@ -2,7 +2,7 @@
 
 ## Three-layer interlinear edition
 
-The Markdown source retains the complete editorial record. The publication renderings use two derivative sections per poem section: original plus close transliteration, followed by original plus interpretive modern English.
+The Markdown source retains the complete editorial record. The publication renderings use two derivative sections per poem section: original plus interpretive modern English, followed by original plus close transliteration.
 
 | Line | Original digitized text | Expanded text | Literal modern-English gloss | Interpretive modern-English rendering | Notes | Confidence |
 | ---: | --- | --- | --- | --- | --- | --- |
