@@ -5,6 +5,7 @@ path = Path(__file__).resolve().parent / 'working/interlinear-source.tsv'
 
 updates = {
     47: ('if it is grafted at the proper time', 'Raysowne matches Middle English raysoun/resoun, “reason” or “reasonably.” The preceding grafting instructions give a September–April window and the next line promises fruit the following season; this context supports “at the proper time,” but the exact phrase remains editorial.'),
+    61: ('every year, without fail', 'The source has the anomalous form oust-drede. Read as out + drede, it recalls the attested Middle English idiom out of drede/withouten drede, “without doubt, surely”; in this vine-manuring context, “without fail” gives the clearest modern sense.'),
     30: ('like the blade and edge of a knife', 'The printed reading is “bake”; context and Amherst’s later quotation support “blade.”'),
     69: ('these are hardy herbs', 'Amherst explicitly glosses “herbys vn-meke” as “hardy.”'),
     133: ('use it in cooking and for sauces as well', 'Amherst’s note glosses “sewese” as “sauces.”'),
@@ -24,7 +25,7 @@ updates = {
 }
 
 confidence = {
-    30: 'high', 47: 'medium', 69: 'high', 133: 'high', 161: 'high', 163: 'high', 165: 'high',
+    30: 'high', 47: 'medium', 61: 'medium', 69: 'high', 133: 'high', 161: 'high', 163: 'high', 165: 'high',
     167: 'high', 170: 'high', 172: 'high', 173: 'high', 175: 'medium', 176: 'high',
     180: 'medium', 187: 'high',
 }

@@ -107,6 +107,7 @@ confidence: low
 - [Britten and Holland, *A Dictionary of English Plant-Names*](https://www.biodiversitylibrary.org/item/220926), London, 1886. Public domain; use for variant plant names and historical identifications, not as a substitute for the medieval text.
 - [Alicia Amherst, *A History of Gardening in England*](https://upload.wikimedia.org/wikipedia/commons/0/09/A_History_of_gardening_in_England_%28IA_cu31924016404471%29.pdf), London, 1895. Public domain; retained locally as `references/Amherst-History-of-Gardening-in-England-1895.pdf`. Use as a corroborating witness for plant names and practical glosses, not as a substitute for the supplied scan.
 - [Trevor et al., “Notes — 15th century poem on garden plants,” *BSBI News* no. 127 (September 2014)](https://bsbi.org/wp-content/uploads/dlm_uploads/BSBI-News-No.-127.pdf), p. 34. Online-only specialist commentary; use for the compound analysis of `Carsyndylls`, not as a replacement for the source reading.
+- [Michiko Ogura, “Differences in Signification among Historically-Based Dictionaries of English,” *Florilegium* 26 (2009)](https://journals.lib.unb.ca/index.php/flor/article/download/18447/25554/32722), pp. 74–75. The discussion records Middle English `drede` as “doubt” and the phrases “out of drede” / “withouten drede” as “without doubt, assuredly, surely.”
 
 ### Modern-reader terminology reference
 
@@ -119,7 +120,7 @@ The supplied scan and transcription are project inputs under the repository’s 
 ## Contextual vetting of formerly unresolved readings
 
 - `raysowne` (line 47) is read provisionally as “at the proper time.” The immediate passage specifies grafting from September to April, then says a properly timed graft will bear the next season. The lexical match to `raysoun/resoun` supports the adverbial sense, but the exact phrase remains medium confidence.
-- `oust-drede` (line 61) remains untranslated. Its immediate context is annual dunging of vines, but no reliable lexical or horticultural parallel establishes whether it names an application, a treatment, or a corrupt reading.
+- `oust-drede` (line 61) is provisionally reconstructed as `out drede`, yielding “without doubt/surely”; because the vine passage describes annual dunging and spreading manure around the plants, the modern rendering is “every year, without fail.” The phrase is now medium confidence, but the anomalous `oust` spelling remains noted.
 - `Carsyndylls` (line 175) is treated as a plant-name item because it occurs inside a continuous herb list. The cress-plus-lily analysis explains the form but does not establish a single botanical referent.
 - `þe wold` (line 180) is read as “weld,” not upland “wold,” because it occurs in the herb list and historical dictionaries attest `wold/wolde` as a spelling variant of weld/dyer’s rocket.
 - `lesyng’` (line 187) is read through the established phrase `without lesyng` (“without falsehood,” “truly,” “without fail”). The surrounding syntax and the following dung-bed condition support “Saffron must have beds well made with manure—truly.”
