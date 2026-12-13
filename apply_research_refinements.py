@@ -4,6 +4,7 @@ from pathlib import Path
 path = Path(__file__).resolve().parent / 'working/interlinear-source.tsv'
 
 updates = {
+    47: ('if it is grafted at the proper time', 'Raysowne matches Middle English raysoun/resoun, “reason” or “reasonably”; the grafting context supports “at the proper time,” but the exact phrase remains editorial.'),
     30: ('like the blade and edge of a knife', 'The printed reading is “bake”; context and Amherst’s later quotation support “blade.”'),
     69: ('these are hardy herbs', 'Amherst explicitly glosses “herbys vn-meke” as “hardy.”'),
     133: ('use it in cooking and for sauces as well', 'Amherst’s note glosses “sewese” as “sauces.”'),
@@ -15,14 +16,17 @@ updates = {
     170: ('great centaury, horse-heal, adder’s-tongue, and bigold', 'Amherst’s Byguit and Britten–Holland’s Bigold identify the final plant as Chrysanthemum segetum.'),
     172: ('waybread (plantain), groundsel, alexanders, and bruise-wort', 'Amherst’s Weȝbrede is Plantago major, modern waybread/plantain.'),
     173: ('celery, lavender, radish, sanicle, and white mustard', 'Amherst identifies Merege as celery and Seueny as white mustard.'),
-    175: ('carsindyllys [possibly cress or lily], strawberries, and motherwort', 'Amherst records Carsyndylls as “cress, and lily ?”; the identification remains uncertain.'),
+    175: ('carsindyllys (a name combining cress and lily), strawberries, and motherwort', 'Amherst records Carsyndylls as “cress, and lily ?”; a later specialist plant-name study analyzes it as a hybrid of “cress” and “dyllys” (lily/daffodil), but the referent remains uncertain.'),
+    180: ('hollyhock, coriander, peony, and weld (dyer’s rocket)', 'Middle English wold/wolde is a documented spelling variant of weld, the dyer’s rocket (Reseda luteola); the plant-list context supports this reading.'),
+    187: ('saffron must have beds well made with manure—truly', 'Lesyng means “lying” or “falsehood”; the phrase without lesyng means “without falsehood,” “truly,” or “without fail.”'),
     176: ('ox-tongue (langbefe), tutsan, tansy, and fieldwort', 'Amherst identifies Langbefe as ox-tongue/bugloss and Totesayne as Hypericum.'),
     178: ('daffodil, unidentified redenay, primrose, and oculus Christi', 'Amherst’s plant list leaves Redenay without an identification.'),
 }
 
 confidence = {
-    30: 'high', 69: 'high', 133: 'high', 161: 'high', 163: 'high', 165: 'high',
-    167: 'high', 170: 'high', 172: 'high', 173: 'high', 176: 'high',
+    30: 'high', 47: 'medium', 69: 'high', 133: 'high', 161: 'high', 163: 'high', 165: 'high',
+    167: 'high', 170: 'high', 172: 'high', 173: 'high', 175: 'medium', 176: 'high',
+    180: 'medium', 187: 'high',
 }
 
 rows = []

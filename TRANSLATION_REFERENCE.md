@@ -106,6 +106,7 @@ confidence: low
 
 - [Britten and Holland, *A Dictionary of English Plant-Names*](https://www.biodiversitylibrary.org/item/220926), London, 1886. Public domain; use for variant plant names and historical identifications, not as a substitute for the medieval text.
 - [Alicia Amherst, *A History of Gardening in England*](https://upload.wikimedia.org/wikipedia/commons/0/09/A_History_of_gardening_in_England_%28IA_cu31924016404471%29.pdf), London, 1895. Public domain; retained locally as `references/Amherst-History-of-Gardening-in-England-1895.pdf`. Use as a corroborating witness for plant names and practical glosses, not as a substitute for the supplied scan.
+- [Trevor et al., “Notes — 15th century poem on garden plants,” *BSBI News* no. 127 (September 2014)](https://bsbi.org/wp-content/uploads/dlm_uploads/BSBI-News-No.-127.pdf), p. 34. Online-only specialist commentary; use for the compound analysis of `Carsyndylls`, not as a replacement for the source reading.
 
 ### Modern-reader terminology reference
 
