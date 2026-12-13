@@ -9,6 +9,7 @@ This reference governs the line-by-line edition of the poem in this directory.
 3. The Middle English Dictionary (MED) — primary lexical authority for Middle English forms, senses, grammar, and dated usage.
 4. Amherst’s notes and glossary in the supplied scan — primary project-specific commentary and plant-name evidence.
 5. Britten and Holland, *A Dictionary of English Plant-Names* (1886) — specialist plant-name reference.
+6. Alicia Amherst, *A History of Gardening in England* (1895) — retained public-domain secondary witness with a plant-name list and explanatory notes on the poem’s gardening practices.
 6. Middle English corpus parallels and paleography guides — supporting evidence only.
 7. Editorial inference — permitted only when marked with a confidence note.
 
@@ -104,6 +105,7 @@ confidence: low
 ### Public-domain plant-name authority
 
 - [Britten and Holland, *A Dictionary of English Plant-Names*](https://www.biodiversitylibrary.org/item/220926), London, 1886. Public domain; use for variant plant names and historical identifications, not as a substitute for the medieval text.
+- [Alicia Amherst, *A History of Gardening in England*](https://upload.wikimedia.org/wikipedia/commons/0/09/A_History_of_gardening_in_England_%28IA_cu31924016404471%29.pdf), London, 1895. Public domain; retained locally as `references/Amherst-History-of-Gardening-in-England-1895.pdf`. Use as a corroborating witness for plant names and practical glosses, not as a substitute for the supplied scan.
 
 ### Modern-reader terminology reference
 
@@ -111,7 +113,7 @@ confidence: low
 
 ## Acquisition and licensing record
 
-The supplied scan and transcription are project inputs under the repository’s version control. The local-copy and attribution matrix is maintained in [`references/ATTRIBUTIONS.md`](references/ATTRIBUTIONS.md), with checksums in [`references/SHA256SUMS`](references/SHA256SUMS). The MED and other online editorial resources are cited by URL rather than redistributed because this repository has no verified license to mirror their page content. Britten and Holland’s 1886 dictionary is public domain and is stored locally with provenance metadata. Cambridge manuscript images are not incorporated into this edition unless their attribution and non-commercial/no-derivatives conditions are preserved.
+The supplied scan and transcription are project inputs under the repository’s version control. The local-copy and attribution matrix is maintained in [`references/ATTRIBUTIONS.md`](references/ATTRIBUTIONS.md), with checksums in [`references/SHA256SUMS`](references/SHA256SUMS). The MED and other online editorial resources are cited by URL rather than redistributed because this repository has no verified license to mirror their page content. Britten and Holland’s 1886 dictionary and Amherst’s 1895 history are public domain and are stored locally with provenance metadata. Cambridge manuscript images are not incorporated into this edition unless their attribution and non-commercial/no-derivatives conditions are preserved.
 
 ## Validation requirements
 
