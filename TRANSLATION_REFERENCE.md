@@ -116,6 +116,14 @@ confidence: low
 
 The supplied scan and transcription are project inputs under the repository’s version control. The local-copy and attribution matrix is maintained in [`references/ATTRIBUTIONS.md`](references/ATTRIBUTIONS.md), with checksums in [`references/SHA256SUMS`](references/SHA256SUMS). The MED and other online editorial resources are cited by URL rather than redistributed because this repository has no verified license to mirror their page content. Britten and Holland’s 1886 dictionary and Amherst’s 1895 history are public domain and are stored locally with provenance metadata. Cambridge manuscript images are not incorporated into this edition unless their attribution and non-commercial/no-derivatives conditions are preserved.
 
+## Contextual vetting of formerly unresolved readings
+
+- `raysowne` (line 47) is read provisionally as “at the proper time.” The immediate passage specifies grafting from September to April, then says a properly timed graft will bear the next season. The lexical match to `raysoun/resoun` supports the adverbial sense, but the exact phrase remains medium confidence.
+- `oust-drede` (line 61) remains untranslated. Its immediate context is annual dunging of vines, but no reliable lexical or horticultural parallel establishes whether it names an application, a treatment, or a corrupt reading.
+- `Carsyndylls` (line 175) is treated as a plant-name item because it occurs inside a continuous herb list. The cress-plus-lily analysis explains the form but does not establish a single botanical referent.
+- `þe wold` (line 180) is read as “weld,” not upland “wold,” because it occurs in the herb list and historical dictionaries attest `wold/wolde` as a spelling variant of weld/dyer’s rocket.
+- `lesyng’` (line 187) is read through the established phrase `without lesyng` (“without falsehood,” “truly,” “without fail”). The surrounding syntax and the following dung-bed condition support “Saffron must have beds well made with manure—truly.”
+
 ## Validation requirements
 
 Before rendering EPUB or PDF:
