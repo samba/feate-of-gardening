@@ -13,6 +13,10 @@ This repository retains the primary project input and every reference that is kn
 
 The MED, Middle English Compendium, METS editorial guide, Harvard paleography guide, Cambridge manuscript catalogue, Amherst web reproduction, and RHS terminology glossary are cited in [`../TRANSLATION_REFERENCE.md`](../TRANSLATION_REFERENCE.md). Their pages are not mirrored because this repository has no verified redistribution license for those copies. The manifest records the URL, publisher, retrieval date, and use made of each source.
 
+## Versioned interpretive resources
+
+- [`../working/interpretation-alternatives.tsv`](../working/interpretation-alternatives.tsv) — project-authored register of plausible alternate readings, preferred readings, contextual tests, and reasons for rejection or retention.
+
 ## Integrity
 
 SHA-256 values are recorded in `SHA256SUMS` beside this file and are checked from the repository root.

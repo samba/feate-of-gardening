@@ -10,8 +10,8 @@ This reference governs the line-by-line edition of the poem in this directory.
 4. Amherst’s notes and glossary in the supplied scan — primary project-specific commentary and plant-name evidence.
 5. Britten and Holland, *A Dictionary of English Plant-Names* (1886) — specialist plant-name reference.
 6. Alicia Amherst, *A History of Gardening in England* (1895) — retained public-domain secondary witness with a plant-name list and explanatory notes on the poem’s gardening practices.
-6. Middle English corpus parallels and paleography guides — supporting evidence only.
-7. Editorial inference — permitted only when marked with a confidence note.
+7. Middle English corpus parallels and paleography guides — supporting evidence only.
+8. Editorial inference — permitted only when marked with a confidence note.
 
 ## Required text layers
 
@@ -78,9 +78,9 @@ line: 47
 original_digitized_text: Yf he be graffyd at raysowne
 expanded_text: If he be grafted at raysowne
 literal_gloss: If it is grafted at “raysowne” [uncertain]
-interpretive_translation: If it is grafted at the proper season [probable sense]
-notes: The source reading “raysowne” is retained; “proper season” is an interpretive inference from context and Amherst’s note.
-confidence: low
+interpretive_translation: If it is grafted at the proper time
+notes: The source reading “raysowne” is retained; Middle English raysoun/resoun and the surrounding September–April grafting instruction support “proper time,” but the exact phrase remains editorial.
+confidence: medium
 ```
 
 ## Reference materials
@@ -89,6 +89,7 @@ confidence: low
 
 - `Feate of Gardening.pdf` — source scan; committed.
 - `feate-of-gardening-image-transcription.md` — source transcription; committed.
+- `working/interpretation-alternatives.tsv` — versioned register of plausible alternate readings and the contextual reasons for preferring or rejecting them.
 - This file — project translation policy and evidence hierarchy.
 
 ### Online lexical and editorial authorities
@@ -124,6 +125,8 @@ The supplied scan and transcription are project inputs under the repository’s 
 - `Carsyndylls` (line 175) is treated as a plant-name item because it occurs inside a continuous herb list. The cress-plus-lily analysis explains the form but does not establish a single botanical referent.
 - `þe wold` (line 180) is read as “weld,” not upland “wold,” because it occurs in the herb list and historical dictionaries attest `wold/wolde` as a spelling variant of weld/dyer’s rocket.
 - `lesyng’` (line 187) is read through the established phrase `without lesyng` (“without falsehood,” “truly,” “without fail”). The surrounding syntax and the following dung-bed condition support “Saffron must have beds well made with manure—truly.”
+
+Plausible alternatives are retained in [`working/interpretation-alternatives.tsv`](working/interpretation-alternatives.tsv). That register does not alter the preferred publication text; it records alternatives that remain linguistically or contextually defensible, along with alternatives rejected because they fail the poem’s syntax or gardening context.
 
 ## Validation requirements
 
