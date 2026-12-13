@@ -92,6 +92,8 @@ confidence: low
 
 ### Online lexical and editorial authorities
 
+- [Amherst article reproduction and remarks](https://ellicesblog.wordpress.com/2017/10/30/a-feate-on-gardening/) — used as a searchable witness to Amherst’s printed lineation, glossary remarks, dialect notes, and the explicit uncertainty at line 148; it is a secondary web reproduction, not a replacement for the supplied scan.
+
 - [Middle English Dictionary](https://quod.lib.umich.edu/m/middle-english-dictionary/dictionary) — University of Michigan, open online dictionary for English c. 1100–1500.
 - [Middle English Compendium](https://www.libraries.rutgers.edu/databases/mid_eng_comp) — MED, bibliography, and searchable corpus.
 - [MED project files and documentation](https://websites.umich.edu/~pfs/mec/med/) — headword/variant data, entry IDs, and limits of the modern-equivalent mapping.
