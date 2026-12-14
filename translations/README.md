@@ -14,3 +14,12 @@ as a scholarly translation and is not covered by a blanket project license.
 Reviewed project-authored translation and editorial material is CC BY 4.0;
 see [`../LICENSE-TEXT`](../LICENSE-TEXT), [`../NOTICE`](../NOTICE), and
 [`../RIGHTS.md`](../RIGHTS.md).
+
+## PR rendering
+
+The `Render translation publications` GitHub Actions workflow runs for pull
+requests that change translation Markdown or the renderer. It validates the
+196-line structure, skips drafts marked unavailable, and uploads one PDF and
+one EPUB per completed language as the `translation-publications` workflow
+artifact. Reader-facing tables contain only a line reference, the original,
+and the translated derivative.

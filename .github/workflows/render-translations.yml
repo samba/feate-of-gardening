@@ -1,0 +1,40 @@
+name: Render translation publications
+
+on:
+  pull_request:
+    paths:
+      - "translations/markdown/**/*.md"
+      - "translations/render_markdown.py"
+      - ".github/workflows/render-translations.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-translations-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install rendering tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes pandoc
+          python3 -m pip install --user weasyprint==70.0
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Render completed translation Markdown
+        run: python3 translations/render_markdown.py
+
+      - name: Upload PDF and EPUB artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: translation-publications
+          path: translations/build/*.{pdf,epub}
+          if-no-files-found: error
