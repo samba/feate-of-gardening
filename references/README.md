@@ -16,6 +16,7 @@ The MED, Middle English Compendium, METS editorial guide, Harvard paleography gu
 ## Versioned interpretive resources
 
 - [`../working/interpretation-alternatives.tsv`](../working/interpretation-alternatives.tsv) — project-authored register of plausible alternate readings, preferred readings, contextual tests, and reasons for rejection or retention.
+- [`UNCERTAINTY_REGISTER.md`](UNCERTAINTY_REGISTER.md) — complete inventory of medium-confidence rows, unresolved words, scholarly evidence, recommended interpretations, and retained alternatives.
 
 ## Integrity
 
