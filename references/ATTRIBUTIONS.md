@@ -18,8 +18,17 @@ This manifest distinguishes retained files from online-only references. “Retai
 | harvard_paleography | — | Harvard Chaucer site, “How to Read Medieval Handwriting” | [Harvard paleography guide](https://chaucer.fas.harvard.edu/how-read-medieval-handwriting-paleography), retrieved 2026-12-13 | Online-only; no redistribution license verified | Abbreviation and script context |
 | cambridge_catalogue | — | Cambridge University, Trinity MS O.9.38 catalogue record | [Cambridge manuscript catalogue](https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-COLLEGE-O-00009-00038), retrieved 2026-12-13 | Online-only; no redistribution license verified | Manuscript context and dating |
 | rhs_glossary | — | Royal Horticultural Society, “Seed sowing glossary” | [RHS glossary](https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/seed-sowing-glossary), retrieved 2026-12-13 | Online-only; no redistribution license verified | Modern explanation of dibber/dibble |
+| cambridge_ms_o938 | — | Cambridge University, Trinity College MS O.9.38 catalogue record | [Cambridge manuscript catalogue](https://medieval.lib.cam.ac.uk/catalogue/Trinity/MS-TRINITY-COLLEGE-O-00009-00038), retrieved 2026-12-13 | Online-only catalogue record; no redistribution license verified | Manuscript contents, hands, folios, rubric, provenance, and dating |
+| harvey_1985 | — | John H. Harvey, “The First English Garden Book: Mayster Jon Gardener’s Treatise and its Background,” *Garden History* 13.2 (1985), 83–101 | [Wellcome bibliographic record](https://preview.wellcomecollection.org/works/fqy5sveq), retrieved 2026-12-13 | Online-only scholarly article; no redistribution license verified | Dating, originality, Latin-source question, and practical character |
+| edmondson_2014 | — | John Edmondson, “A fifteenth century poem on garden plants: reinterpretation of its botanical names,” *BSBI News* 127 (2014), 33–36 | [BSBI News PDF](https://bsbi.org/wp-content/uploads/dlm_uploads/BSBI-News-No.-127.pdf), retrieved 2026-12-13 | Online-only scholarly article; no redistribution license verified | Botanical identifications and alternatives |
+| collier_2000 | — | Heather Diane Collier, *Late Fifteenth and Early Sixteenth-Century Manuscript Miscellanies: The Sources and Contexts of MS Balliol 354*, PhD thesis (Queen’s University Belfast, 2000) | [QUB repository PDF](https://pure.qub.ac.uk/files/433759156/Late_fifteenth_and_early_sixteenth_century_manuscript_miscellanies_the_sources_and_contexts_of_MS_Balliol_354..pdf), retrieved 2026-12-13 | Repository terms permit personal non-commercial research access but prohibit redistribution | Scholarly debate and related vernacular gardening texts |
 
 The local public-domain PDF is accompanied by its source URL and checksum. Online-only sources remain reproducible through their citations without copying protected page content into the repository.
+
+The detailed comparative assessment is recorded in
+[`SCHOLARLY_ANALYSIS.md`](SCHOLARLY_ANALYSIS.md). It preserves source
+attribution, retrieval dates, uncertainty, and the distinction between
+scholarly findings and project interpretation.
 
 ## Project licensing boundary
 
