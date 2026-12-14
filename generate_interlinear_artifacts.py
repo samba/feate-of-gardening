@@ -34,7 +34,7 @@ def write_markdown():
         '| ---: | --- | --- | --- | --- | --- | --- |',
     ]
     for row in rows:
-        values = [row[key].replace('|', '\\|') for key in ('line', 'original_digitized_text', 'expanded_text', 'literal_gloss', 'interpretive_translation', 'notes', 'confidence')]
+        values = [row[key].replace('|', '\\|').replace('[', '(').replace(']', ')') for key in ('line', 'original_digitized_text', 'expanded_text', 'literal_gloss', 'interpretive_translation', 'notes', 'confidence')]
         md.append('| ' + ' | '.join(values) + ' |')
     (ROOT / 'feate-of-gardening-interlinear.md').write_text('\n'.join(md) + '\n')
 
