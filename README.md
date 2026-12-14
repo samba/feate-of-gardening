@@ -21,15 +21,15 @@ source text.
 
 For the easiest reading experience, begin with the modern interpretive edition:
 
-- [Modern English HTML](feate-of-gardening-modern.html)
-- [Modern English PDF](feate-of-gardening-modern.pdf)
-- [Modern English EPUB](feate-of-gardening-modern.epub)
+- [Modern English HTML](translations/feate-of-gardening-modern.html)
+- [Modern English PDF](translations/feate-of-gardening-modern.pdf)
+- [Modern English EPUB](translations/feate-of-gardening-modern.epub)
 
 The close edition stays nearer to the source syntax:
 
-- [Close-translation HTML](feate-of-gardening-close.html)
-- [Close-translation PDF](feate-of-gardening-close.pdf)
-- [Close-translation EPUB](feate-of-gardening-close.epub)
+- [Close-translation HTML](translations/feate-of-gardening-close.html)
+- [Close-translation PDF](translations/feate-of-gardening-close.pdf)
+- [Close-translation EPUB](translations/feate-of-gardening-close.epub)
 
 For line-by-line study, use the [interlinear Markdown edition](feate-of-gardening-interlinear.md).
 It keeps the original digitized form, abbreviation expansions, close gloss,

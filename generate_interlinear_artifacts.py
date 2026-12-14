@@ -3,6 +3,7 @@ import html
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+TRANSLATIONS = ROOT / 'translations'
 rows = list(csv.DictReader((ROOT / 'working/interlinear-source.tsv').open(), delimiter='\t'))
 SECTIONS = [
     ('The Feat of Gardening', 1, 12),
@@ -77,7 +78,7 @@ def write_mode(mode, title, field, heading):
         apparatus = f"<b>Expanded:</b> {esc(row['expanded_text'])}<br><b>Note:</b> {esc(row['notes'])}<br><b>Confidence:</b> {esc(row['confidence'])}"
         parts.append(f'<tr><td class="note-line">{esc(row["line"])}</td><td class="note">{apparatus}</td></tr>')
     parts.append('</tbody></table></div></body></html>')
-    (ROOT / f'feate-of-gardening-{mode}.html').write_text(''.join(parts))
+    (TRANSLATIONS / f'feate-of-gardening-{mode}.html').write_text(''.join(parts))
 
 
 write_markdown()
