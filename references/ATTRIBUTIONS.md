@@ -20,3 +20,12 @@ This manifest distinguishes retained files from online-only references. “Retai
 | rhs_glossary | — | Royal Horticultural Society, “Seed sowing glossary” | [RHS glossary](https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/seed-sowing-glossary), retrieved 2026-12-13 | Online-only; no redistribution license verified | Modern explanation of dibber/dibble |
 
 The local public-domain PDF is accompanied by its source URL and checksum. Online-only sources remain reproducible through their citations without copying protected page content into the repository.
+
+## Project licensing boundary
+
+Project-authored code is MIT-licensed under `../LICENSE-CODE`. Project-authored
+transcription, editorial notes, reviewed translations, interpretations, and
+metadata are CC BY 4.0 under `../LICENSE-TEXT`. These grants do not extend to
+the user-supplied scan, retained reference PDFs, online-only sources, embedded
+fonts, or unreviewed machine-assisted translation output. See `../NOTICE` and
+`../RIGHTS.md` for the component-level rights map.
