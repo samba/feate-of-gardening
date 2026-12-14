@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | și ce pomi sunt potriviți să rodească împreună |
 | 17 | Appul and a appul-tre | pair apples with apple trees | împerecheați mere cu meri |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | pentru că aceasta este cea mai bună pereche naturală |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | în ceea ce privește perele, îmi amintesc |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | în ceea ce privește perele, îmi amintesc |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | altoiți para pe un păducel |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | altoiți mere și pere |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | din septembrie până în aprilie |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | unde urmează să ajungă altoiul tău |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | tăiați grefa |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | între lemnul nou și cel vechi |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | pentru ca altoul să poată prinde rădăcini și să crească |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | pentru ca altoul să poată prinde rădăcini și să crească |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | ca lama și muchia unui cuțit |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | puneți o pană în mijlocul copacului |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | astfel încât cele două părți sunt forțate să se despartă |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Fiecare lună are locul ei în program. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | plantați și semănați în fiecare lună, după cum este necesar |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Mai este cea mai bună lună pentru culturile de vară. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Iulie este următorul pentru culturile de toamnă. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Iulie este următorul pentru culturile de toamnă. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Noiembrie este al treilea, pentru culturile de iarnă |
 | 108 | Mars for lent so mote y þe | March is for Lent | Martie este pentru Postul Mare |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Îngrășați temeinic pământul. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | săpați și lucrați temeinic solul |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | după ce ai semănat sămânța pe rânduri |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Lăsați răsadurile netulburate timp de patru săptămâni. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Când perioada de patru săptămâni s-a încheiat. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Când perioada de patru săptămâni s-a încheiat. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Ridicați toate răsadurile. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Transplantați-le în sol fertil. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Vor crește în legume bune și lungi. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | folosește-l la gătit și la sosuri |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Nu lăsați pătrunjelul să devină prea înalt. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Permiterea unei înălțimi excesive este o greșeală gravă. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Se va ofili sau se va slăbi dacă este suprapus. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Se va ofili sau se va slăbi dacă este suprapus. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Pătrunjelul nu trebuie transplantat. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Semănatul este cea mai bună metodă pentru pătrunjel. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Când vrei să producă semințe. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | ai-le aici și acolo |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | printre ierburile Irlandei |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | iată multe dintre ele |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pellitory, dittander, rue și sage |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pellitory, dittander, rue și sage |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | slam, cimbru, isop și orașă |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | mentă, sărat, creson de grădină și spanac |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | salată verde, calamintă, avens și borage |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | iris, valeriană, scabious și spearwort |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | verbena, măcrișul, nufărul și hepatica |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | ureche de șoarece, agrimonie, caprifoi și cârniș |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | centaury mare, vindecător de cal, limbă de viperă și bătrân |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | centaury mare, vindecător de cal, limbă de viperă și bătrân |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | găină, mușețel, candiță sălbatică și cusătă |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | pâine (patlagină), mărunțiș, alexandri și mustață |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | țelină, lavandă, ridichi, sanicle și muștar alb |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | periwinkle, violet, cowslip, and crin |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (un nume care combină cresonul și crinul), căpșunile și mușca |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | limbă de bou (langbefe), tutsan, tansy și fieldwort |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpin, catnip, horehound și floare de câmp |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | narcise, redenay neidentificat, primulă și oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | limbă de bou (langbefe), tutsan, tansy și fieldwort |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpin, catnip, horehound și floare de câmp |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | narcise, redenay neidentificat, primulă și oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | trandafir roșu, trandafir alb, foxglove și pimpernel |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | hollyhock, coriandru, bujor și sudură (racheta vopsitorului) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | de Sfântul Mihail, toate aceste ierburi |

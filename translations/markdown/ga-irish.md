@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | agus cé na crainn atá oiriúnach chun torthaí a iompar le chéile |
 | 17 | Appul and a appul-tre | pair apples with apple trees | péire úlla le crainn úll |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | toisc gurb é sin an péireáil nádúrtha is fearr |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | maidir le piorraí, is cuimhin liom |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | maidir le piorraí, is cuimhin liom |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | grafáil an piorra ar an sceach gheal |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | graft úlla agus piorraí |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | ó Mheán Fómhair go dtí Aibreán |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | cá háit a rachaidh do ghreamacht |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | gearr do ghreamacht |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | idir an t-adhmad nua agus an sean |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | ionas gur féidir leis an ghreamú fréamh a ghlacadh agus fás |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | ionas gur féidir leis an ghreamú fréamh a ghlacadh agus fás |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | cosúil leis an lann agus imeall scian |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | cuir ding i lár an chrainn |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | ionas go gceanglaítear an dá thaobh óna chéile |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Tá a áit féin ag gach mí sa sceideal. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | plandáil agus cránach gach mí de réir mar is gá |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Is í Bealtaine an mhí is fearr le haghaidh barra samhraidh. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Is é Iúil seo chugainn do bharra an fhómhair. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Is é Iúil seo chugainn do bharra an fhómhair. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Is é an tríú Samhain, do bharra geimhridh |
 | 108 | Mars for lent so mote y þe | March is for Lent | Tá Márta don Charghas |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Aoiligh an talamh go maith. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | tochailt agus oibrigh an ithir go críochnúil |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | tar éis duit an síol a chur i sraitheanna |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Fág na síológa gan cur isteach ar feadh ceithre seachtaine. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Nuair a bheidh an tréimhse ceithre seachtaine dar críoch. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Nuair a bheidh an tréimhse ceithre seachtaine dar críoch. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Ardaigh na síológa go léir. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Déan iad a thrasphlandáil go ithir thorthúil. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Fásfaidh siad ina nglasraí maithe fada. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | bain úsáid as sa chócaireacht agus le haghaidh anlainn freisin |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Ná lig don peirsil éirí ró-ard. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Is botún tromchúiseach é airde iomarcach a cheadú. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Cloisfidh sé nó éireoidh sé lag má tá sé rófhásta. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Cloisfidh sé nó éireoidh sé lag má tá sé rófhásta. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Níor chóir peirsil a thrasphlandú. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Is é cur peirsil an modh is fearr. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Nuair is mian leat é a tháirgeadh síolta. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | bíodh siad anseo agus ansiúd |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | i measc luibheanna na hÉireann |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | seo a lán acu |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pellitory, dittander, rue, agus saoi |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pellitory, dittander, rue, agus saoi |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | clary, tíme, hyssop, agus oráiste |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | miontas, savory, biolar gairdín, agus spionáiste |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | leitís, calamint, avens, agus borage |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | iris, valerian, scabious, agus sleá |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | vervain, sorn coill, lile an uisce, agus lus an ae |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | cluas luiche, agrimony, féithleann, agus bugle |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | céad mór, leigheas capaill, teanga na mbreiseán, agus mór-ór |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | céad mór, leigheas capaill, teanga na mbreiseán, agus mór-ór |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | cailleach na gcearc, chamomile, barróg fhiáin, agus lus an chromchinn |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | arán bealach (lusán), lus an choire, alexanders, agus bruise-wort |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | soilire, lavender, raidis, sanicle, agus mustaird bán |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | faobhar, violet, ruaille buaille, agus lile |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (ainm a chomhcheanglaíonn biolar agus lile), sútha talún agus lus na máthar |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | daimh (langbefe), tutsan, tansy, agus lus na páirce |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpine, catnip, horehound, agus bláth na páirce |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | lus an chromchinn, redenay anaithnid, sabhaircín, agus oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | daimh (langbefe), tutsan, tansy, agus lus na páirce |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpine, catnip, horehound, agus bláth na páirce |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | lus an chromchinn, redenay anaithnid, sabhaircín, agus oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | rós dearg, rós bán, sionnach, agus lus an phimpernel |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | cuileann, lus an choire, peony, agus táthú (roicéad ruaime) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | faoi Lá Fhéile Mhíchíl, na luibheanna seo go léir |

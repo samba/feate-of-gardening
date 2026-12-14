@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | in katera drevesa so primerna za skupno obroditev |
 | 17 | Appul and a appul-tre | pair apples with apple trees | združi jabolka z jablanami |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | , ker je to najboljši naravni par |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | glede hrušk pa se spomnim |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | glede hrušk pa se spomnim |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | hruško cepimo na glog |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | cepi jablane in hruške |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | od septembra do aprila |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | kam naj gre vaš presadek |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | odrežite svoj presadek |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | med novim lesom in starim |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | , da se cepič lahko ukorenini in raste |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | , da se cepič lahko ukorenini in raste |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | kot rezilo in rob noža |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | postavite klin v sredino drevesa |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | , tako da sta obe strani prisiljeni narazen |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Vsak mesec ima svoje mesto na urniku. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | posadite in sejte vsak mesec po potrebi |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Maj je najboljši mesec za poletne pridelke. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Julij je naslednji za jesenske pridelke. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Julij je naslednji za jesenske pridelke. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | November je tretji, za ozimne posevke |
 | 108 | Mars for lent so mote y þe | March is for Lent | Marec je za postni čas |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Tla temeljito pognojite. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | zemljo temeljito prekopljemo in obdelamo |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | potem, ko posejete seme v vrste |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Sadike pustimo nemotene štiri tedne. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Ko se štiritedensko obdobje konča. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Ko se štiritedensko obdobje konča. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Dvignemo vse sadike. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Presadimo jih v rodovitno zemljo. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Zrasla bo dobra, dolga zelenjava. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | uporabljajte ga pri kuhanju in tudi za omake |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Naj peteršilj ne postane previsok. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Dopuščanje prevelike višine je resna napaka. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Če se preveč razraste, bo ovenel ali oslabel. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Če se preveč razraste, bo ovenel ali oslabel. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Peteršilja ne presajamo. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Za peteršilj je najboljša setev. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Ko želite, da proizvede seme. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | jih imam tu in tam |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | med zelišči Irske |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | tukaj jih je veliko |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pelitorij, ditander, ruta in žajbelj |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pelitorij, ditander, ruta in žajbelj |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | muškatna kislina, timijan, izop in orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | meta, šetraj, vrtna kreša in špinača |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | solata, kalamint, aven in boraga |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | perunika, baldrijan, skorjica in drevo |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | verbena, lesna kislica, vodna lilija in jetrnik |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | mišje uho, agrimonija, kovačnik in hrošč |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | veliki centaury, konjski zdravilec, gadilov jezik in veliko zlato |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | veliki centaury, konjski zdravilec, gadilov jezik in veliko zlato |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | kokošja bana, kamilica, divja mokrica in šivka |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | potni kruhek (trpotec), mletica, aleksandra in modrica |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | zelena, sivka, redkev, sanika in bela gorjušica |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | zimzelen, vijolica, gomolj in lilija |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (ime, ki združuje krešo in lilijo), jagode in materino dušico |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | volovski jezik (langbefe), tutsan, tansy in njivska |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpine, mačje mete, hrta in poljske rože |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | narcis, neidentificirani redenay, jeglič in oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | volovski jezik (langbefe), tutsan, tansy in njivska |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpine, mačje mete, hrta in poljske rože |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | narcis, neidentificirani redenay, jeglič in oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | rdeča vrtnica, bela vrtnica, naprstec in šmarnica |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | borovnica, koriander, potonika in zvar (barvarska rukola) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | do Miklavža vsa ta zelišča |

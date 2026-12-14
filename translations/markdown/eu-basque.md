@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | eta zein zuhaitz diren elkarrekin fruituak emateko |
 | 17 | Appul and a appul-tre | pair apples with apple trees | parekatu sagarrak sagarrondoekin |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | hori delako bikote natural onena |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | udareei dagokienez, gogoratzen dut |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | udareei dagokienez, gogoratzen dut |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | udarea txertatu elorri batean |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | sagarrak eta udareak txertatu |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | irailetik apirilera |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | zure injertoa nora joan behar den |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | moztu injertoa |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | egur berriaren eta zaharraren artean |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | txertoa errotu eta hazi dadin |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | txertoa errotu eta hazi dadin |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | labana baten xafla eta ertza bezala |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | jarri ziri bat zuhaitzaren erdian |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | beraz, bi aldeak behartuta daude |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Hilabete bakoitzak bere lekua du ordutegian. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | landatu eta erein hilero behar bezala |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Maiatza da udako laboreetarako hilabeterik onena. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Uztaila hurrengoa da udazkeneko laboreetarako. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Uztaila hurrengoa da udazkeneko laboreetarako. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Azaroa hirugarrena da, neguko laboreetarako |
 | 108 | Mars for lent so mote y þe | March is for Lent | Martxoa garizumakoa da |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Ona ezazu ondo lurra. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | zulatu eta landu lurra ondo |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | hazia ilaratan erein ondoren |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Utzi plantulak trabarik gabe lau astez. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Lau asteko epea amaitu denean. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Lau asteko epea amaitu denean. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Altxatu landare guztiak. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Transplantatu itzazu lur emankorretan. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Barazki on eta luze bihurtuko dira. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | erabili sukaldaritzan eta saltsetan ere |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Ez utzi perrexila altuegi bihurtzen. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Gehiegizko altuera onartzea akats larria da. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Zimeldu edo ahuldu egingo da haziz gero. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Zimeldu edo ahuldu egingo da haziz gero. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Perrexila ez da transplantatu behar. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Ereitea da perrexilarako metodorik onena. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Hazia ekoiztea nahi duzunean. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | izan itzazu han eta hemen |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | Irlandako belar artean |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | hona hemen horietako asko |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pellitory, dittander, rue eta sage |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pellitory, dittander, rue eta sage |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | argia, ezkaia, hisopoa eta oraka |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | menda, gazia, lorategiko kresala eta espinakak |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | letxuga, kalamint, avens eta borraja |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | irisa, valeriana, scabious eta lantza |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | berbaina, egurra, nenfarra eta gibela |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | sagu-belarria, agrimonia, txiribedia eta korneta |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | zentauro handia, zaldi-sendatzea, batearen mihia eta bigold |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | zentauro handia, zaldi-sendatzea, batearen mihia eta bigold |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | oiloa, kamamila, basatia eta puntada |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | bide-ogia (platanoa), lur-zuloa, alexandroa eta ubeldura |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | apioa, izpilikua, errefautxoa, saniclea eta mostaza zuria |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | bigarroa, bioleta, behi-slipa eta lilia |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (kresala eta lilia konbinatzen dituen izena), marrubiak eta amatxoa |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | idi-mihia (langbefe), tutsana, tansy eta landwort |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpinoa, katu-harina, orehound eta soro-lorea |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | narcisoa, identifikatu gabeko redeny, primrose eta oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | idi-mihia (langbefe), tutsana, tansy eta landwort |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpinoa, katu-harina, orehound eta soro-lorea |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | narcisoa, identifikatu gabeko redeny, primrose eta oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | arrosa gorria, arrosa zuria, azeri-gulla eta pipirina |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | hollyhock, martorri, peonia eta soldadura (tindagailuaren suziria) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | San Migel egunez, belar horiek guztiak |

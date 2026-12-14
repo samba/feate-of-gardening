@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | ਅਤੇ ਕਿਹੜੇ ਰੁੱਖ ਇਕੱਠੇ ਫਲ ਦੇਣ ਲਈ ਢੁਕਵੇਂ ਹਨ |
 | 17 | Appul and a appul-tre | pair apples with apple trees | ਸੇਬਾਂ ਦੇ ਦਰਖਤਾਂ ਨਾਲ ਸੇਬਾਂ ਦਾ ਜੋੜਾ ਬਣਾਓ |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | ਕਿਉਂਕਿ ਇਹ ਸਭ ਤੋਂ ਵਧੀਆ ਕੁਦਰਤੀ ਜੋੜੀ ਹੈ |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | ਜਿਵੇਂ ਕਿ ਨਾਸ਼ਪਾਤੀ ਲਈ, ਮੈਨੂੰ ਯਾਦ ਹੈ |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | ਜਿਵੇਂ ਕਿ ਨਾਸ਼ਪਾਤੀ ਲਈ, ਮੈਨੂੰ ਯਾਦ ਹੈ |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | ਨਾਸ਼ਪਾਤੀ ਨੂੰ ਇੱਕ ਹਾਥੋਰਨ ਉੱਤੇ ਕਲਮ ਕਰੋ |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | ਸੇਬ ਅਤੇ ਨਾਸ਼ਪਾਤੀ ਗ੍ਰਾਫਟ ਕਰੋ |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | ਸਤੰਬਰ ਤੋਂ ਅਪ੍ਰੈਲ ਤੱਕ |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | ਜਿੱਥੇ ਤੁਹਾਡਾ ਗ੍ਰਾਫਟ ਜਾਣਾ ਹੈ |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | ਆਪਣੀ ਕਲਮ ਕੱਟੋ |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | ਨਵੀਂ ਲੱਕੜ ਅਤੇ ਪੁਰਾਣੀ ਲੱਕੜ ਦੇ ਵਿਚਕਾਰ |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | ਤਾਂ ਜੋ ਗ੍ਰਾਫਟ ਜੜ੍ਹ ਫੜ ਸਕੇ ਅਤੇ ਵਧ ਸਕੇ |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | ਤਾਂ ਜੋ ਗ੍ਰਾਫਟ ਜੜ੍ਹ ਫੜ ਸਕੇ ਅਤੇ ਵਧ ਸਕੇ |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | ਬਲੇਡ ਅਤੇ ਚਾਕੂ ਦੇ ਕਿਨਾਰੇ ਵਰਗਾ |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | ਰੁੱਖ ਦੇ ਵਿਚਕਾਰ ਇੱਕ ਪਾੜਾ ਲਗਾਓ |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | ਇਸ ਲਈ ਦੋਵੇਂ ਪਾਸਿਆਂ ਨੂੰ ਵੱਖ ਕਰਨ ਲਈ ਮਜਬੂਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | ਹਰ ਮਹੀਨੇ ਦੀ ਸਮਾਂ-ਸਾਰਣੀ ਵਿੱਚ ਆਪਣੀ ਥਾਂ ਹੁੰਦੀ ਹੈ। |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | ਹਰ ਮਹੀਨੇ ਲੋੜ ਅਨੁਸਾਰ ਬੀਜੋ ਅਤੇ ਬੀਜੋ |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | ਮਈ ਗਰਮੀਆਂ ਦੀਆਂ ਫਸਲਾਂ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਮਹੀਨਾ ਹੈ। |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | ਜੁਲਾਈ ਪਤਝੜ ਦੀਆਂ ਫਸਲਾਂ ਲਈ ਅਗਲੀ ਹੈ। |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | ਜੁਲਾਈ ਪਤਝੜ ਦੀਆਂ ਫਸਲਾਂ ਲਈ ਅਗਲੀ ਹੈ। |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | ਨਵੰਬਰ ਤੀਜਾ ਹੈ, ਸਰਦੀਆਂ ਦੀਆਂ ਫਸਲਾਂ ਲਈ |
 | 108 | Mars for lent so mote y þe | March is for Lent | ਮਾਰਚ ਲੇੰਟ ਲਈ ਹੈ |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | ਜ਼ਮੀਨ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਖਾਦ ਦਿਓ। |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | ਮਿੱਟੀ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਖੋਦੋ ਅਤੇ ਕੰਮ ਕਰੋ |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | ਕਤਾਰਾਂ ਵਿੱਚ ਬੀਜ ਬੀਜਣ ਤੋਂ ਬਾਅਦ |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | ਪੌਦਿਆਂ ਨੂੰ ਚਾਰ ਹਫ਼ਤਿਆਂ ਤੱਕ ਬਿਨਾਂ ਕਿਸੇ ਰੁਕਾਵਟ ਦੇ ਛੱਡੋ। |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | ਜਦੋਂ ਚਾਰ ਹਫ਼ਤਿਆਂ ਦੀ ਮਿਆਦ ਸਮਾਪਤ ਹੋ ਗਈ ਹੈ। |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | ਜਦੋਂ ਚਾਰ ਹਫ਼ਤਿਆਂ ਦੀ ਮਿਆਦ ਸਮਾਪਤ ਹੋ ਗਈ ਹੈ। |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | ਸਾਰੇ ਬੂਟੇ ਚੁੱਕੋ। |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | ਇਹਨਾਂ ਨੂੰ ਉਪਜਾਊ ਮਿੱਟੀ ਵਿੱਚ ਟ੍ਰਾਂਸਪਲਾਂਟ ਕਰੋ। |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | ਉਹ ਚੰਗੀਆਂ, ਲੰਬੀਆਂ ਸਬਜ਼ੀਆਂ ਵਿੱਚ ਉੱਗਣਗੇ। |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | ਇਸਨੂੰ ਖਾਣਾ ਪਕਾਉਣ ਅਤੇ ਸਾਸ ਲਈ ਵੀ ਵਰਤੋ |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | ਪਾਰਸਲੇ ਨੂੰ ਜ਼ਿਆਦਾ ਲੰਬਾ ਨਾ ਹੋਣ ਦਿਓ। |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | ਬਹੁਤ ਜ਼ਿਆਦਾ ਉਚਾਈ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣਾ ਇੱਕ ਗੰਭੀਰ ਗਲਤੀ ਹੈ। |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | ਜ਼ਿਆਦਾ ਵਧਣ 'ਤੇ ਇਹ ਸੁੱਕ ਜਾਵੇਗਾ ਜਾਂ ਕਮਜ਼ੋਰ ਹੋ ਜਾਵੇਗਾ। |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | ਜ਼ਿਆਦਾ ਵਧਣ 'ਤੇ ਇਹ ਸੁੱਕ ਜਾਵੇਗਾ ਜਾਂ ਕਮਜ਼ੋਰ ਹੋ ਜਾਵੇਗਾ। |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | ਪਾਰਸਲੇ ਨੂੰ ਟ੍ਰਾਂਸਪਲਾਂਟ ਨਹੀਂ ਕੀਤਾ ਜਾਣਾ ਚਾਹੀਦਾ। |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | ਪਾਰਸਲੇ ਲਈ ਬਿਜਾਈ ਸਭ ਤੋਂ ਵਧੀਆ ਤਰੀਕਾ ਹੈ। |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | ਜਦੋਂ ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਇਹ ਬੀਜ ਪੈਦਾ ਕਰੇ। |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | ਉਹਨਾਂ ਨੂੰ ਇੱਥੇ ਅਤੇ ਉੱਥੇ ਹੈ |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | ਆਇਰਲੈਂਡ ਦੀਆਂ ਜੜੀਆਂ ਬੂਟੀਆਂ ਵਿੱਚੋਂ |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | ਇੱਥੇ ਉਹਨਾਂ ਵਿੱਚੋਂ ਬਹੁਤ ਸਾਰੇ ਹਨ |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | ਪੈਲੀਟੋਰੀ, ਡਿਟੈਂਡਰ, ਰੂ, ਅਤੇ ਰਿਸ਼ੀ |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | ਪੈਲੀਟੋਰੀ, ਡਿਟੈਂਡਰ, ਰੂ, ਅਤੇ ਰਿਸ਼ੀ |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | ਕਲੈਰੀ, ਥਾਈਮ, ਹਾਈਸੌਪ ਅਤੇ ਓਰੈਚ |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | ਪੁਦੀਨਾ, ਮਸਾਲੇਦਾਰ, ਗਾਰਡਨ ਕ੍ਰੇਸ, ਅਤੇ ਪਾਲਕ |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | ਸਲਾਦ, ਕੈਲਾਮਿੰਟ, ਐਵਨਸ, ਅਤੇ ਬੋਰੇਜ |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | ਆਇਰਿਸ, ਵੈਲੇਰੀਅਨ, ਖੁਰਕ ਵਾਲਾ, ਅਤੇ ਬਰਛੇ ਵਾਲਾ |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | ਵਰਵੇਨ, ਲੱਕੜ-ਸੋਰੇਲ, ਵਾਟਰ ਲਿਲੀ, ਅਤੇ ਲਿਵਰਵਰਟ |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | ਮਾਊਸ-ਕੰਨ, ਐਗਰੀਮੋਨੀ, ਹਨੀਸਕਲ, ਅਤੇ ਬਿਗਲ |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | ਮਹਾਨ ਸ਼ਤਾਬਦੀ, ਘੋੜਾ-ਚੰਗਾ, ਜੋੜਨ ਵਾਲੀ ਜੀਭ, ਅਤੇ ਬਿਗਓਲਡ |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | ਮਹਾਨ ਸ਼ਤਾਬਦੀ, ਘੋੜਾ-ਚੰਗਾ, ਜੋੜਨ ਵਾਲੀ ਜੀਭ, ਅਤੇ ਬਿਗਓਲਡ |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | ਹੈਨਬੇਨ, ਕੈਮੋਮਾਈਲ, ਜੰਗਲੀ ਟੀਜ਼ਲ, ਅਤੇ ਸਟੀਚਵਰਟ |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | ਵੇਅਬ੍ਰੇਡ (ਪਲਾਂਟੇਨ), ਗਰਾਉਂਡਸੇਲ, ਅਲੈਗਜ਼ੈਂਡਰ, ਅਤੇ ਬਰੂਜ਼-ਵਰਟ |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | ਸੈਲਰੀ, ਲਵੈਂਡਰ, ਮੂਲੀ, ਸੇਨਿਕਲ, ਅਤੇ ਚਿੱਟੀ ਰਾਈ |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | ਪੈਰੀਵਿੰਕਲ, ਵਾਇਲੇਟ, ਕਾਉਸਲਿਪ, ਅਤੇ ਲਿਲੀ |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | ਕਾਰਸਿੰਡਿਲਿਸ (ਕ੍ਰੇਸ ਅਤੇ ਲਿਲੀ ਨੂੰ ਜੋੜਨ ਵਾਲਾ ਨਾਮ), ਸਟ੍ਰਾਬੇਰੀ ਅਤੇ ਮਦਰਵਰਟ |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | ਬਲਦ-ਜੀਭ (ਲੈਂਗਬੇਫ), ਟੂਟਸਨ, ਟੈਂਸੀ, ਅਤੇ ਫੀਲਡਵਰਟ |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | ਆਰਪਾਈਨ, ਕੈਟਨਿਪ, ਹੋਰਹਾਊਂਡ, ਅਤੇ ਖੇਤ-ਫੁੱਲ |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | ਡੈਫੋਡਿਲ, ਅਣਪਛਾਤੀ ਰੇਡਨੇ, ਪ੍ਰਾਈਮਰੋਜ਼, ਅਤੇ ਓਕੁਲਸ ਕ੍ਰਿਸਟੀ |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | ਬਲਦ-ਜੀਭ (ਲੈਂਗਬੇਫ), ਟੂਟਸਨ, ਟੈਂਸੀ, ਅਤੇ ਫੀਲਡਵਰਟ |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | ਆਰਪਾਈਨ, ਕੈਟਨਿਪ, ਹੋਰਹਾਊਂਡ, ਅਤੇ ਖੇਤ-ਫੁੱਲ |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | ਡੈਫੋਡਿਲ, ਅਣਪਛਾਤੀ ਰੇਡਨੇ, ਪ੍ਰਾਈਮਰੋਜ਼, ਅਤੇ ਓਕੁਲਸ ਕ੍ਰਿਸਟੀ |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | ਲਾਲ ਗੁਲਾਬ, ਚਿੱਟਾ ਗੁਲਾਬ, ਫੋਕਸਗਲੋਵ, ਅਤੇ ਪਿਮਪਰਨੇਲ |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | ਹੋਲੀਹਾਕ, ਧਨੀਆ, ਪੀਓਨੀ, ਅਤੇ ਵੇਲਡ (ਡੇਅਰ ਦਾ ਰਾਕੇਟ) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | , ਇਹ ਸਾਰੀਆਂ ਜੜੀ-ਬੂਟੀਆਂ |

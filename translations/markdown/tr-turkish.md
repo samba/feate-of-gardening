@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | ve hangi ağaçların birlikte meyve vermeye uygun olduğu |
 | 17 | Appul and a appul-tre | pair apples with apple trees | elmaları elma ağaçlarıyla eşleştirmek |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | çünkü bu en iyi doğal eşleşmedir |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | armutlara gelince, hatırlıyorum |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | armutlara gelince, hatırlıyorum |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | armudu alıç üzerine aşılayın |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | elma ve armut aşısı |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | Eylül'den Nisan'a kadar |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | greftin nereye gideceği |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | grefti kesin |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | yeni ahşap ile eski ahşap arasında |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | greftin kök salıp büyüyebilmesi için |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | greftin kök salıp büyüyebilmesi için |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | bıçağın ağzı ve kenarı gibi |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | ağacın ortasına bir takoz yerleştirin |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | yani iki taraf birbirinden ayrılmaya zorlanır |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Programda her ayın ayrı bir yeri vardır. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | her ay gerektiği gibi ekin ve ekin |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Mayıs ayı yaz mahsulleri için en uygun aydır. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Sonbahar mahsulleri için sırada Temmuz ayı var. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Sonbahar mahsulleri için sırada Temmuz ayı var. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Kasım ayı kışlık ürünler için üçüncü aydır |
 | 108 | Mars for lent so mote y þe | March is for Lent | Mart Büyük Perhiz içindir |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Toprağı iyice gübreleyin. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | toprağı iyice kazın ve işleyin |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | sıra sıra tohum ektikten sonra |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Fideleri dört hafta boyunca rahatsız edilmeden bırakın. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Dört haftalık süre bittiğinde. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Dört haftalık süre bittiğinde. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Tüm fidanları kaldırın. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Verimli toprağa nakledin. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | İyi, uzun sebzelere dönüşecekler. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | yemek pişirmede ve soslarda da kullanın |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Maydanozların çok uzun olmasına izin vermeyin. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Aşırı yüksekliğe izin vermek ciddi bir hatadır. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Fazla büyümüşse solar veya zayıflar. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Fazla büyümüşse solar veya zayıflar. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Maydanoz ekilmemelidir. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Maydanoz ekimi en iyi yöntemdir. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Tohum vermesini istediğinizde. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | onları orada burada bulundurun |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | İrlanda'nın şifalı otları arasında |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | işte onlardan birçoğu |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pellitory, dittander, sedef otu ve adaçayı |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pellitory, dittander, sedef otu ve adaçayı |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | misk, kekik, mercanköşkotu ve orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | nane, tuzlu, tere ve ıspanak |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | marul, kalamint, avens ve hodan |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | iris, kediotu, uyuz ve mızrak otu |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | mine çiçeği, kuzukulağı, nilüfer ve ciğer otu |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | fare kulağı, yabani ot, hanımeli ve borazan |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | büyük kantaron, at iyileştirmesi, engerek dili ve büyük yaşlılık |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | büyük kantaron, at iyileştirmesi, engerek dili ve büyük yaşlılık |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | banotu, papatya, yabani teasel ve dikiş otu |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | yol ekmeği (muz), yer otu, iskender otu ve şerbetçiotu |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | kereviz, lavanta, turp, sanicle ve beyaz hardal |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | deniz salyangozu, menekşe, çuha çiçeği ve zambak |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (tere ve zambağı birleştiren bir isim), çilek ve anaç |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | öküz dili (langbefe), tutsan, solucan otu ve tarla otu |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpine, kedi nanesi, tazı ve tarla çiçeği |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | nergis, tanımlanamayan redenay, çuha çiçeği ve oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | öküz dili (langbefe), tutsan, solucan otu ve tarla otu |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpine, kedi nanesi, tazı ve tarla çiçeği |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | nergis, tanımlanamayan redenay, çuha çiçeği ve oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | kırmızı gül, beyaz gül, yüksük otu ve pezevenk |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | gülhatmi, kişniş, şakayık ve kaynak (boyacının roketi) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | Aziz Michael Günü'ne kadar tüm bu şifalı bitkiler |

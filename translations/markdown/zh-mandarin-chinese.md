@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | 哪些树适合一起结果子 |
 | 17 | Appul and a appul-tre | pair apples with apple trees | 将苹果与苹果树配对 |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | 因为那是最好的天然搭配 |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | 至于梨子，我记得 |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | 至于梨子，我记得 |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | 将梨嫁接到山楂上 |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | 嫁接苹果和梨 |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | 从九月到四月 |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | 您的移植物要去哪里 |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | 剪断移植物 |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | 新木与旧木之间 |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | 使嫁接物能够生根生长 |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | 使嫁接物能够生根生长 |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | 就像刀刃和刀刃 |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | 在树中间放置一个楔子 |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | 所以两侧被迫分开 |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | 每个月在日程表中都有自己的位置。 |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | 每月按要求种植和播种 |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | 五月是夏季作物生长最好的月份。 |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | 七月是秋季作物的下一个季节。 |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | 七月是秋季作物的下一个季节。 |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | 十一月第三，冬季作物 |
 | 108 | Mars for lent so mote y þe | March is for Lent | 三月是四旬斋 |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | 彻底施肥。 |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | 彻底挖掘并处理土壤 |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | 当你把种子成行播种后 |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | 让幼苗不受干扰四个星期。 |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | 当四个星期的期限结束时。 |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | 当四个星期的期限结束时。 |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | 举起所有的幼苗。 |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | 将它们移植到肥沃的土壤中。 |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | 它们会长成又好又长的蔬菜。 |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | 也可用于烹饪和酱汁 |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | 不要让欧芹变得太高。 |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | 允许过高的高度是一个严重的错误。 |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | 如果杂草丛生，它会枯萎或变弱。 |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | 如果杂草丛生，它会枯萎或变弱。 |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | 欧芹不宜移植。 |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | 播种是欧芹最好的方法。 |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | 当你想让它产生种子时。 |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | 到处都有 |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | 爱尔兰草药 |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | 这里有很多 |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | 臭草、dittander、芸香和鼠尾草 |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | 臭草、dittander、芸香和鼠尾草 |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | 快乐，百里香，牛膝草和 orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | 薄荷、咸味、水芹和菠菜 |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | 生菜、卡拉薄荷、燕麦和琉璃苣 |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | 鸢尾、缬草、山楂和矛草 |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | 马鞭草、酢浆草、睡莲和地钱 |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | 鼠耳、仙鹤草、金银花、号角 |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | 大百里马、马医、蝰蛇之舌和大金 |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | 大百里马、马医、蝰蛇之舌和大金 |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | 天仙子、洋甘菊、野续断草和仙草 |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | 路面包（车前草）、地精、亚历山大和青草 |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | 芹菜、薰衣草、萝卜、sanicle、白芥末 |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | 长春花、紫罗兰、黄花九轮草和百合 |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys（水芹和百合的组合名称）、草莓和益母草 |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | 牛舌 (langbefe)、tutsan、艾菊和田草 |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | 山楂、猫薄荷、苦海草和野花 |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | 水仙花、不明红花、报春花和克丽丝蒂 |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | 牛舌 (langbefe)、tutsan、艾菊和田草 |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | 山楂、猫薄荷、苦海草和野花 |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | 水仙花、不明红花、报春花和克丽丝蒂 |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | 红玫瑰、白玫瑰、毛地黄、pimpernel |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | 蜀葵、芫荽、牡丹和焊条（染色火箭） |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | 圣迈克尔节，所有这些草药 |

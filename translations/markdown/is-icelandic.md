@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | og hvaða tré henta til að bera ávöxt saman |
 | 17 | Appul and a appul-tre | pair apples with apple trees | para epli með eplatrjám |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | vegna þess að það er besta náttúrulega pörunin |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | varðandi perur, man ég |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | varðandi perur, man ég |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | græddu peruna á hagþyrni |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | ígrædd epli og perur |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | frá september til apríl |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | hvert ígræðslan þín á að fara |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | skera ígræðsluna þína |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | á milli nýja viðarins og gamla |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | svo að ígræðslan geti skotið rótum og vaxið |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | svo að ígræðslan geti skotið rótum og vaxið |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | eins og blað og brún hnífs |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | settu fleyg í miðju trésins |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | þannig að hliðarnar tvær þvingast í sundur |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Hver mánuður á sinn stað í dagskránni. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | plantaðu og sáðu í hverjum mánuði eftir þörfum |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Maí er besti mánuðurinn fyrir sumarræktun. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Júlí er næsti fyrir haustuppskeru. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Júlí er næsti fyrir haustuppskeru. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Nóvember er þriðji, fyrir vetrarræktun |
 | 108 | Mars for lent so mote y þe | March is for Lent | Mars er á föstu |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Mykja jörðina vandlega. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | grafa og vinna jarðveginn vandlega |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | eftir að þú sáir fræinu í röðum |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Látið plönturnar vera óáreittar í fjórar vikur. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Þegar fjögurra vikna tímabilinu er lokið. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Þegar fjögurra vikna tímabilinu er lokið. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Lyftu öllum plöntunum. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Græddu þau í frjóan jarðveg. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Þeir munu vaxa í gott, langt grænmeti. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | notaðu það í matreiðslu og í sósur líka |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Ekki láta steinselju verða of háa. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Að leyfa of mikla hæð er alvarleg mistök. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Það visnar eða verður veikt ef það er ofvaxið. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Það visnar eða verður veikt ef það er ofvaxið. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Steinselju ætti ekki að ígræða. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Sáning er besta aðferðin fyrir steinselju. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Þegar þú vilt að það framleiði fræ. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | hafa þá hér og þar |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | meðal jurta Írlands |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | hér eru margar þeirra |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pellitory, dittander, rue og sale |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pellitory, dittander, rue og sale |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | clary, timjan, ísóp og orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | mynta, bragðmikil, garðkarsa og spínat |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | salat, calamint, avens og borage |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | lithimna, valería, hor og spjót |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | rjúpur, viðarsúra, nölilja og lifrar |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | músaeyra, agrimony, honeysuckle og bugle |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | mikil aldaöld, hestalækning, brjóstunga og stórgull |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | mikil aldaöld, hestalækning, brjóstunga og stórgull |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | hænur, kamille, villt kraða og stitchwort |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | waybread (plantain), mala, alexander og marjurt |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | sellerí, lavender, radísa, sanicle og hvítt sinnep |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | golufjóla, fjólubláa, kúaskífur og lilja |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (nafn sem sameinar karsa og lilju), jarðarber og móðurjurt |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | uxatunga (langbefe), tútsan, tófur og túnur |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpínu, kattarnípa, horehound og akurblóm |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | blómapottur, óþekktur redenay, primrose og oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | uxatunga (langbefe), tútsan, tófur og túnur |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpínu, kattarnípa, horehound og akurblóm |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | blómapottur, óþekktur redenay, primrose og oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | rauð rós, hvít rós, fingurgómur og pimpernel |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | hollyhock, kóríander, peony og weld (dyer's rocket) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | af degi heilags Mikaels, allar þessar jurtir |

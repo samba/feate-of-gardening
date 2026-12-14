@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | e quais árvores são adequadas para dar frutos juntas |
 | 17 | Appul and a appul-tre | pair apples with apple trees | emparelhe maçãs com macieiras |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | porque esse é o melhor emparelhamento natural |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | quanto às peras, lembro-me |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | quanto às peras, lembro-me |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | enxertar a pêra em um espinheiro |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | enxertar maçãs e peras |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | de setembro a abril |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | para onde seu enxerto deve ir |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | corte seu enxerto |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | entre a madeira nova e a velha |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | para que o enxerto crie raízes e cresça |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | para que o enxerto crie raízes e cresça |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | como a lâmina e o fio de uma faca |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | coloque uma cunha no meio da árvore |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | então os dois lados são forçados a se separar |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Cada mês tem seu lugar na programação. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | plantar e semear todos os meses conforme necessário |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Maio é o melhor mês para as colheitas de verão. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Julho é o próximo mês para as colheitas de outono. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Julho é o próximo mês para as colheitas de outono. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Novembro é o terceiro, para colheitas de inverno |
 | 108 | Mars for lent so mote y þe | March is for Lent | Março é para a Quaresma |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Estrume bem o solo. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | cavar e trabalhar bem o solo |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | depois de semear a semente em fileiras |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Deixe as mudas intactas por quatro semanas. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Quando o período de quatro semanas terminar. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Quando o período de quatro semanas terminar. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Levante todas as mudas. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Transplante-os em solo fértil. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Eles se transformarão em vegetais bons e longos. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | use-o na culinária e também em molhos |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Não deixe a salsa ficar muito alta. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Permitir altura excessiva é um erro grave. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Ele murchará ou ficará fraco se crescer demais. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Ele murchará ou ficará fraco se crescer demais. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | A salsa não deve ser transplantada. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | A semeadura é o melhor método para a salsa. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Quando você deseja produzir sementes. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | tenha-os aqui e ali |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | entre as ervas da Irlanda |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | aqui estão muitos deles |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pelitório, ditander, arruda e sálvia |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pelitório, ditander, arruda e sálvia |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | esclareia, tomilho, hissopo e orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | hortelã, salgados, agrião e espinafre |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | alface, calamint, avens e borragem |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | íris, valeriana, sarna e lança |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | verbena, azedinha, nenúfar e hepática |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | orelha de rato, agrimônia, madressilva e corneta |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | grande centauro, cura de cavalo, língua de víbora e bigold |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | grande centauro, cura de cavalo, língua de víbora e bigold |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | meimendro, camomila, carda selvagem e erva-costura |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | pão de viagem (banana), groundel, alexanders e erva-de-contusão |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | aipo, lavanda, rabanete, sanícula e mostarda branca |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | pervinca, violeta, prímula e lírio |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (um nome que combina agrião e lírio), morangos e erva-mãe |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | língua de boi (langbefe), tutsan, tanásia e erva-do-campo |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpina, erva-de-gato, marroio e flor do campo |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | narciso, redenay não identificado, prímula e óculo Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | língua de boi (langbefe), tutsan, tanásia e erva-do-campo |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpina, erva-de-gato, marroio e flor do campo |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | narciso, redenay não identificado, prímula e óculo Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | rosa vermelha, rosa branca, dedaleira e pimpinela |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | malva-rosa, coentro, peônia e solda (foguete do tintureiro) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | no dia de São Miguel, todas essas ervas |

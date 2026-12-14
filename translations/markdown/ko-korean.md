@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | 어떤 나무가 함께 열매를 맺기에 적합한지 |
 | 17 | Appul and a appul-tre | pair apples with apple trees | 사과와 사과나무 짝짓기 |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | 그게 가장 자연스러운 페어링이니까 |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | 배는 기억나는데 |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | 배는 기억나는데 |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | 배를 산사나무에 접목 |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | 사과와 배 접목 |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | 9월부터 4월까지 |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | 이식편이 갈 곳 |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | 이식편을 자르세요 |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | 새 나무와 오래된 나무 사이 |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | 접목이 뿌리를 내리고 자랄 수 있도록 |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | 접목이 뿌리를 내리고 자랄 수 있도록 |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | 칼날과 칼날처럼 |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | 나무 중앙에 쐐기를 놓습니다. |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | 그래서 양측이 강제로 분리됩니다. |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | 매달 일정에서 고유한 위치가 있습니다. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | 매달 필요에 따라 식물을 심고 씨를 뿌립니다. |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | 5월은 여름작물 재배에 가장 좋은 달입니다. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | 가을작물 다음은 7월입니다. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | 가을작물 다음은 7월입니다. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | 11월 3번째, 겨울작물 |
 | 108 | Mars for lent so mote y þe | March is for Lent | 3월은 사순절입니다 |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | 땅을 철저히 거름하세요. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | 흙을 열심히 파고 일해요 |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | 씨앗을 줄줄이 뿌린 후 |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | 묘목을 4주 동안 그대로 두십시오. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | 4주간의 기간이 종료된 때. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | 4주간의 기간이 종료된 때. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | 모종을 모두 들어올려주세요. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | 비옥한 토양에 옮겨심습니다. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | 건강하고 긴 야채로 자랄 것입니다. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | 요리에도 활용하고 소스로도 활용해보세요 |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | 파슬리가 너무 커지지 않도록 해주세요. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | 과도한 키를 허용하는 것은 심각한 실수입니다. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | 너무 자라면 시들거나 약해집니다. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | 너무 자라면 시들거나 약해집니다. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | 파슬리는 옮겨 심지 마세요. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | 파슬리는 파종하는 것이 가장 좋은 방법입니다. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | 씨앗을 생산하고 싶을 때. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | 여기저기에 두세요 |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | 아일랜드 허브 중 |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | 여기에 그 중 다수가 있습니다 |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | 펠리토리, 디탄더, 루, 세이지 |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | 펠리토리, 디탄더, 루, 세이지 |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | 클라리, 타임, 우슬초, orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | 민트, 세이보리, 유채과 야채, 시금치 |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | 상추, 칼라민트, 아벤스, 보라지 |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | 붓꽃, 쥐오줌풀, 옴, 창풀 |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | 마편초, 밤색, 수련, 우산이끼 |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | 쥐귀, 아그리모니, 인동덩굴, 나팔 |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | 대백년, 말치유, 가산기, 큰금 |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | 대백년, 말치유, 가산기, 큰금 |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | 사리풀, 카모마일, 야생 티젤, 스티치워트 |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | 웨이브레드(질경이), 땅젤리, 알렉산더, 멍 |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | 셀러리, 라벤더, 무, 산니클, 백겨자 |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | 대수리, 제비꽃, 카우슬립, 백합 |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | 카신딜리(유채과의 야채와 백합을 합친 이름), 딸기, 익모초 |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | 우설(랑베페), 투산, 탠시, 들풀 |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | 오르핀, 캣닢, 박하하운드, 들꽃 |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | 수선화, 정체불명의 redenay, 앵초, oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | 우설(랑베페), 투산, 탠시, 들풀 |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | 오르핀, 캣닢, 박하하운드, 들꽃 |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | 수선화, 정체불명의 redenay, 앵초, oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | 빨간 장미, 흰 장미, 디기탈리스, 핌퍼넬 |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | 접시꽃, 고수풀, 모란, 웰드(염소로켓) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | 성 미카엘 축일에 이 모든 허브들이 |

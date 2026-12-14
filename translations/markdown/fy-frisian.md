@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | en hokker beammen geskikt binne om tegearre frucht te dragen |
 | 17 | Appul and a appul-tre | pair apples with apple trees | pear appels mei appelbeammen |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | om't dat de bêste natuerlike koppeling is |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | as foar pearen, herinner ik my |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | as foar pearen, herinner ik my |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | ent de pear op in meidoorn |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | ent appels en pearen |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | fan septimber oant april |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | wêr't jo graft hinne moat |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | snij jo graft |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | tusken it nije hout en it âlde |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | sadat it graft woartel kin nimme en groeie |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | sadat it graft woartel kin nimme en groeie |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | lykas it blêd en de râne fan in mes |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | pleats in wig yn 'e midden fan' e beam |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | sadat de twa kanten útinoar wurde twongen |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Elke moanne hat in eigen plak yn it skema. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | plant en sied elke moanne as nedich |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Maaie is de bêste moanne foar simmergewaaksen. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | July is folgjende foar hjerstgewaaksen. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | July is folgjende foar hjerstgewaaksen. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Novimber is tredde, foar wintergewaaksen |
 | 108 | Mars for lent so mote y þe | March is for Lent | Maart is foar de moanne |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Dong de grûn yngeand. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | grave en wurkje de boaiem yngeand |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | neidat jo it sied yn rigen siede |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Lit de seedlings fjouwer wiken ûnfersteurd. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | As de perioade fan fjouwer wiken ôfrûn is. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | As de perioade fan fjouwer wiken ôfrûn is. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Til alle seedlings op. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Transplantearje se yn fruchtbere boaiem. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Se sille útgroeie ta goede, lange grienten. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | brûke it ek yn koken en foar sauzen |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Lit peterselie net te heech wurde. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Oermjittige hichte tastean is in serieuze flater. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | It sil ferdwine of swak wurde as oergroeid. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | It sil ferdwine of swak wurde as oergroeid. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Peterselie moat net transplantearre wurde. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Sieden is de bêste metoade foar peterselie. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | As jo ​​​​wolle dat it sied produsearret. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | hawwe se hjir en dêr |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | ûnder de krûden fan Ierlân |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | hjir binne in protte fan harren |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pellitory, ditander, rue, en sage |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pellitory, ditander, rue, en sage |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | clary, tijm, hysop en orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | munt, smaak, túnkers en spinaazje |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | sla, calamint, avens, en borage |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | iris, valeriaan, skurfte en spearwort |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | fervain, houtsorrel, wetterlelie en leverwort |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | mûs-ear, agrimony, kamperfoelie en bugel |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | great centaury, horse-heal, adder's-tongue, and bigold |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | great centaury, horse-heal, adder's-tongue, and bigold |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | henbane, kamille, wylde teasel en stitchwort |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | weibread (weegbree), grûnsel, alexanders, en kneuzingswort |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | selderij, lavendel, radys, sanikle, en wite moster |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | periwinkle, fioele, koeslip en lelie |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (in namme dy't cress en lily kombinearret), strawberries en motherwort |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | okse-tong (langbefe), tutsan, tansy, en fieldwort |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpine, kattenkruid, horehound en fjildblom |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | daffodil, unidentified redenay, primrose en oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | okse-tong (langbefe), tutsan, tansy, en fieldwort |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpine, kattenkruid, horehound en fjildblom |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | daffodil, unidentified redenay, primrose en oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | reade roas, wite roas, fingerhokje en pimpernel |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | stokroos, koriander, pioen, en weld (ferveerraket) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | troch Sint Michaëlsdei, al dizze krûden |

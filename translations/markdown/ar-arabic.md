@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | وما هي الأشجار المناسبة لتثمر معًا |
 | 17 | Appul and a appul-tre | pair apples with apple trees | إقران التفاح بأشجار التفاح |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | لأن ذلك أفضل الاقتران الطبيعي |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | أما الكمثرى على ما أذكر |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | أما الكمثرى على ما أذكر |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | تطعيم الكمثرى على الزعرور |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | تطعيم التفاح والكمثرى |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | من سبتمبر حتى أبريل |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | أين ستذهب تطعيمتك |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | قص طعمك |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | بين الخشب الجديد والقديم |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | حتى يتجذّر الطعم وينمو |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | حتى يتجذّر الطعم وينمو |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | مثل نصل السكين وحافة السكين |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | ضع إسفيناً في وسط الشجرة |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | فيضطر الطرفان إلى التباعد |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | كل شهر له مكانه الخاص في الجدول. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | ازرع وازرع كل شهر حسب الحاجة |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | مايو هو أفضل شهر للمحاصيل الصيفية. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | شهر يوليو المقبل بالنسبة لمحاصيل الخريف. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | شهر يوليو المقبل بالنسبة لمحاصيل الخريف. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | نوفمبر هو الثالث بالنسبة للمحاصيل الشتوية |
 | 108 | Mars for lent so mote y þe | March is for Lent | شهر آذار هو الصوم الكبير |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | سماد الأرض جيداً. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | حفر التربة وعملها جيداً |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | بعد أن تزرع البذرة في صفوف |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | اترك الشتلة دون إزعاج لمدة أربعة أسابيع. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | عند انتهاء فترة الأربعة أسابيع. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | عند انتهاء فترة الأربعة أسابيع. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | ارفع جميع الشتلات. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | زرعها في التربة الخصبة. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | سوف تنمو لتصبح خضروات جيدة وطويلة. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | يستخدم في الطبخ وفي الصلصات أيضاً |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | لا تدع البقدونس يطول كثيراً. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | السماح بالطول الزائد خطأ فادح. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | يذبل أو يضعف إذا كثر. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | يذبل أو يضعف إذا كثر. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | لا ينبغي زرع البقدونس. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | البذر أفضل طريقة لزراعة البقدونس. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | عندما تريدها أن تنتج بذراً. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | لهم هنا وهناك |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | من بين أعشاب إيرلندا |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | هنا الكثير منهم |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | بيليتوري، ديتاندر، رو، ومريمية |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | بيليتوري، ديتاندر، رو، ومريمية |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | كلاري، زعتر، زوفا، وأوراكيا |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | نعناع ومالح وجرجير وسبانخ |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | خس، كلامينت، أفينوس، لسان الثور |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | القزحية، الناردين، الجرب، ونبتة الحربة |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | رعي الحمام، حميض الخشب، زنبق الماء، عشبة الكبد |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | أذن الفأرة والغرث والزهرة والبوق |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | القنطور العظيم، شفاء الحصان، لسان الأفعى، والذهب الكبير |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | القنطور العظيم، شفاء الحصان، لسان الأفعى، والذهب الكبير |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | نبات الهينبان، البابونج، نبات الزهر البري، ونبات الغرز |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | خبز الطريق (الموز)، القرفة، الإسكندر، ونبتة الكدمة |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | كرفس، لافندر، فجل، سنيكل، وخردل أبيض |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | نكة، البنفسج، بقرة، وزنبق |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carindyllys (اسم يجمع بين الرشاد والزنبق) والفراولة ونبتة الأم |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | لسان الثور (لانجبيف)، التوتسان، حشيشة الدود، ونبتة الحقل |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | الأوربين والنعناع البري والنبق وزهرة الحقل |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | النرجس البري، ريديناي غير معروف، زهرة الربيع، وأوكيولوس كريستي |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | لسان الثور (لانجبيف)، التوتسان، حشيشة الدود، ونبتة الحقل |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | الأوربين والنعناع البري والنبق وزهرة الحقل |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | النرجس البري، ريديناي غير معروف، زهرة الربيع، وأوكيولوس كريستي |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | وردة حمراء، وردة بيضاء، قفاز الثعلب، وبمبيرنل |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | نبات الخطمي والكزبرة والفاوانيا واللحام (صاروخ الصباغ) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | بعيد القديس ميخائيل كل هذه الأعشاب |

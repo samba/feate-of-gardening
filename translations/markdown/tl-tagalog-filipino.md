@@ -25,7 +25,7 @@
 | 16 | And what treys ys kynd hem to bere | and which trees are suitable to bear fruit together | at aling mga puno ang angkop na magbunga nang magkasama |
 | 17 | Appul and a appul-tre | pair apples with apple trees | ipares ang mga mansanas sa mga puno ng mansanas |
 | 18 | For ther ys kynd ys most to be | because that is the best natural pairing | dahil iyon ang pinakamagandang natural na pagpapares |
-| 19 | Of pere y mynde ȝorne | as for pears, I recall | tungkol sa peras, naaalala ko |
+| 19 | Of pere y mynde ȝorne | as for pears, I remember eagerly | tungkol sa peras, naaalala ko |
 | 20 | To graffe hym a-pon a haw-thorne. | graft the pear onto a hawthorn | ihugpong ang peras sa isang hawthorn |
 | 21 | Þu myȝt graffe appul & pere | graft apples and pears | graft mansanas at peras |
 | 22 | Fro the monetℎ of septembr’ to auerer | from September through April | mula Setyembre hanggang Abril |
@@ -35,7 +35,7 @@
 | 26 | Where-yn that thy graffe schal be | where your graft is to go | kung saan pupunta ang iyong graft |
 | 27 | Make thy Kyttynge of thy graffe | cut your graft | putulin ang iyong graft |
 | 28 | By-twyne the newe & the olde staffe | between the new wood and the old | sa pagitan ng bagong kahoy at ng luma |
-| 29 | So that hit be made to lyfe | so that the graft can take root and grow | upang ang graft ay mag-ugat at lumago |
+| 29 | So that hit be made to lyfe | so that the graft will take and live | upang ang graft ay mag-ugat at lumago |
 | 30 | As the bake & the egge of a knyfe | like the blade and edge of a knife | parang talim at gilid ng kutsilyo |
 | 31 | A wegge þu sette yn myddys the tre | place a wedge in the tree’s middle | maglagay ng wedge sa gitna ng puno |
 | 32 | That euery syde fro other fle | so the two sides are forced apart | kaya pilit na pinaghiwalay ang dalawang panig |
@@ -112,14 +112,14 @@
 | 103 | Euery moneth hatℏ hys name | Each month has its own place in the schedule. | Ang bawat buwan ay may sariling lugar sa iskedyul. |
 | 104 | To set & sow wᵗ-owt eny blame | plant and sow each month as required | magtanim at maghasik bawat buwan kung kinakailangan |
 | 105 | May for somer ys al the best | May is the best month for summer crops. | Ang Mayo ang pinakamagandang buwan para sa mga pananim sa tag-init. |
-| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn crops. | Hulyo ang susunod para sa mga pananim sa taglagas. |
+| 106 | July for eruyʒtᵃ ys the nexst | July is next for autumn/harvest. | Hulyo ang susunod para sa mga pananim sa taglagas. |
 | 107 | Novembr’ for wynter mote the thyrde be | November is third, for winter crops | Pangatlo ang Nobyembre, para sa mga pananim sa taglamig |
 | 108 | Mars for lent so mote y þe | March is for Lent | Ang Marso ay para sa Kuwaresma |
 | 109 | The lond mote wel y dyngydᵇ be | Manure the ground thoroughly. | Abaan ng maigi ang lupa. |
 | 110 | Y-dolue y-sturyd syre pardeᶜ | dig and work the soil thoroughly | hukayin at gawan ng mabuti ang lupa |
 | 111 | When þu hast y-sow thi sede on long’ | after you sow the seed in rows | pagkatapos mong maghasik ng binhi sa hanay |
 | 112 | Foore wykys ther-after þu let hem stond | Leave the seedlings undisturbed for four weeks. | Iwanan ang mga punla nang hindi nakakagambala sa loob ng apat na linggo. |
-| 113 | When þe iij wykys beþ al ouer gone | When the four-week period has ended. | Kapag natapos na ang apat na linggong panahon. |
+| 113 | When þe iij wykys beþ al ouer gone | When the three-week period has ended. | Kapag natapos na ang apat na linggong panahon. |
 | 114 | Take thy plontys euery-chone | Lift all the seedlings. | Itaas ang lahat ng mga punla. |
 | 115 | And set ham yn kynde fat lond | Transplant them into fertile soil. | Ilipat ang mga ito sa matabang lupa. |
 | 116 | And thay wul fayre wurtys be & long’ | They will grow into good, long vegetables. | Sila ay tutubo at maging mabubuting gulay. |
@@ -142,7 +142,7 @@
 | 133 | Wurtys to make & seweseᵃ also | use it in cooking and for sauces as well | gamitin ito sa pagluluto at para din sa mga sarsa |
 | 134 | Let hym neuer’ to hye go | Do not let parsley become too tall. | Huwag hayaang maging masyadong matangkad ang parsley. |
 | 135 | To let hym grow to hye hit ys grete foly | Allowing excessive height is a serious mistake. | Ang pagpapahintulot sa labis na taas ay isang malubhang pagkakamali. |
-| 136 | For he wul then blestᵇ and wanchyᶜ | It will wither or become weak if overgrown. | Ito ay malalanta o hihina kung tutubo. |
+| 136 | For he wul then blestᵇ and wanchyᶜ | It will be blasted or withered and become weak if overgrown. | Ito ay malalanta o hihina kung tutubo. |
 | 137 | Hys kynde ys nouȝt to be sette | Parsley should not be transplanted. | Hindi dapat i-transplant ang parsley. |
 | 138 | To be sow ys al-ther’ best | Sowing is the best method for parsley. | Ang paghahasik ay ang pinakamahusay na paraan para sa perehil. |
 | 139 | Þat þt þe sede schal bere the | When you want it to produce seed. | Kapag gusto mo itong magbunga. |
@@ -165,7 +165,7 @@
 | 156 | Þu schalt haue ham here A rewe | have them here and there | mayroon sila dito at doon |
 | 157 | Of al the herby s of yrlonde | among the herbs of Ireland | kabilang sa mga halamang gamot ng Ireland |
 | 158 | Here þu schalt knowe many oneʰ | here are many of them | narito ang marami sa kanila |
-| 159 | Pelyter dytawnder rewe & sage | pellitory, dittander, rue, and sage | pellitory, dittander, rue, at sage |
+| 159 | Pelyter dytawnder rewe & sage | pellitory, dittany/dittander, rue, and sage | pellitory, dittander, rue, at sage |
 | 160 | Clarey tyme ys ope and orage | clary, thyme, hyssop, and orache | clary, thyme, hyssop, at orache |
 | 161 | Myntys sauerey tuncarse & spynage | mint, savory, garden cress, and spinach | mint, malasa, garden cress, at spinach |
 | 162 | Letows calamynte auans & borage | lettuce, calamint, avens, and borage | lettuce, calamint, avens, at borage |
@@ -176,15 +176,15 @@
 | 167 | Gladyn valeryan scabyas & sperewort | iris, valerian, scabious, and spearwort | iris, valerian, scabious, at spearwort |
 | 168 | Vernyȝn wodesowr’ waterlyly & lyuerwort | vervain, wood-sorrel, water lily, and liverwort | vervain, wood-sorrel, water lily, at liverwort |
 | 169 | Mousere’ agri moyne honysoke & bught | mouse-ear, agrimony, honeysuckle, and bugle | mouse-ear, agrimony, honeysuckle, at bugle |
-| 170 | Centory horsel adderstong’ & byȝutℏ | great centaury, horse-heal, adder’s-tongue, and bigold | great centaury, horse-heal, adder’s-tongue, at bigold |
+| 170 | Centory horsel adderstong’ & byȝutℏ | knapweed/centaury, horse-heal, adder’s-tongue, and bigold | great centaury, horse-heal, adder’s-tongue, at bigold |
 | 171 | Henbane camemyl wyldtesyl & stylchewort | henbane, chamomile, wild teasel, and stitchwort | henbane, chamomile, wild teasel, at stitchwort |
 | 172 | Weyȝrde growdyswȝly elysauder & brysewort | waybread (plantain), groundsel, alexanders, and bruise-wort | waybread (plantain), groundsel, alexander, at bruise-wort |
 | 173 | Merege lawyndur radysche sanycle & seuenȝ | celery, lavender, radish, sanicle, and white mustard | kintsay, lavender, labanos, sanicle, at puting mustasa |
 | 174 | Peryȝnke violet cowslyppe and lyly | periwinkle, violet, cowslip, and lily | periwinkle, violet, cowslip, at lily |
 | 175 | Carsyndyllys strowberys and moderwort | carsindyllys (a name combining cress and lily), strawberries, and motherwort | carsindyllys (isang pangalan na pinagsasama ang cress at lily), strawberry, at motherwort |
-| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and fieldwort | ox-tongue (langbefe), tutsan, tansy, at fieldwort |
-| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and field-flower | orpine, catnip, horehound, at field-flower |
-| 178 | Affodyl redenay primrole & oculus Christi | daffodil, unidentified redenay, primrose, and oculus Christi | daffodil, hindi kilalang redenay, primrose, at oculus Christi |
+| 176 | Lang’lebe totesayne tansay & feldewort | ox-tongue (langbefe), tutsan, tansy, and felwort, probably autumn gentian | ox-tongue (langbefe), tutsan, tansy, at fieldwort |
+| 177 | Orpy nepte horehownd & flos campi | orpine, catnip, horehound, and probably ragged robin (field-flower) | orpine, catnip, horehound, at field-flower |
+| 178 | Affodyl redenay primrole & oculus Christi | daffodil, red ray (probably perennial rye-grass), primrose, and oculus Christi | daffodil, hindi kilalang redenay, primrose, at oculus Christi |
 | 179 | Rose ryde rose whyste foxgloue & pympernold | red rose, white rose, foxglove, and pimpernel | pulang rosas, puting rosas, foxglove, at pimpernel |
 | 180 | Holyhocke coryawnder pyony & þe wold | hollyhock, coriander, peony, and weld (dyer’s rocket) | hollyhock, coriander, peony, at weld (dyer’s rocket) |
 | 181 | Al tℏis herby s by seynt Mychael | by Saint Michael’s Day, all these herbs | ng Saint Michael’s Day, lahat ng mga halamang ito |
