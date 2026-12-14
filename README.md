@@ -17,6 +17,21 @@ names, abbreviations, damaged readings, and practical details remain uncertain;
 the edition preserves those uncertainties instead of silently replacing the
 source text.
 
+### A working historical hypothesis
+
+The poem may preserve a body of older, inherited horticultural knowledge that
+John Gardener versified for transmission to later generations. Its combination
+of manure, ash, clay, moss, wood, seed saving, seasonal timing, grafting,
+vegetables, herbs, and saffron can be read as an integrated approach to
+maintaining fertility and useful production.
+
+This remains a hypothesis, not an established fact. The surviving text does
+not prove that John composed an earlier lost work, or that he was consciously
+responding to a decline in practical knowledge. Nor does the poem describe a
+complete self-sustaining farm: it focuses on garden practice rather than
+livestock, field rotation, labor, storage, or land tenure. “Holistic” is used
+here as a modern interpretive description, not as a medieval category.
+
 ## Start with the modern edition
 
 For the easiest reading experience, begin with the modern interpretive edition:
