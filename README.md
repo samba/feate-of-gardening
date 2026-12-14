@@ -32,6 +32,18 @@ complete self-sustaining farm: it focuses on garden practice rather than
 livestock, field rotation, labor, storage, or land tenure. “Holistic” is used
 here as a modern interpretive description, not as a medieval category.
 
+### A contemporary civic reflection
+
+Communities that produce a meaningful share of their own food can strengthen
+local resilience: knowledge, resources, and responsibility remain distributed
+among households and neighbors. In turn, resilient communities may support
+healthier democratic life through social cohesion, practical mutual reliance,
+and greater local autonomy.
+
+This is a contemporary civic interpretation of the poem’s integrated garden
+practice, not a claim about what John Gardener consciously intended or a
+conclusion established by the surviving text alone.
+
 ## Start with the modern edition
 
 For the easiest reading experience, begin with the modern interpretive edition:
